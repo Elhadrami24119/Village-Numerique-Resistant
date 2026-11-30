@@ -1,0 +1,50 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Illustration de la mission Sauver les ordinateurs" fill="none">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#C6F432" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0B0B0C" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#g)"/>
+  <!-- workbench -->
+  <rect x="60" y="290" width="520" height="18" rx="9" fill="#141416" stroke="#ffffff" stroke-opacity="0.12"/>
+  <!-- computer tower -->
+  <g transform="translate(120,120)">
+    <rect x="0" y="0" width="150" height="170" rx="14" fill="#0f0f10" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1.5"/>
+    <rect x="14" y="16" width="122" height="96" rx="8" fill="#141416"/>
+    <circle cx="75" cy="64" r="26" stroke="#C6F432" stroke-width="2" fill="none"/>
+    <path d="M62 64 L75 52 L88 64 L75 76 Z" fill="#C6F432" fill-opacity="0.85"/>
+    <rect x="14" y="124" width="40" height="6" rx="3" fill="#C6F432" fill-opacity="0.7"/>
+    <rect x="62" y="124" width="74" height="6" rx="3" fill="#ffffff" fill-opacity="0.2"/>
+    <rect x="14" y="138" width="122" height="6" rx="3" fill="#ffffff" fill-opacity="0.12"/>
+  </g>
+  <!-- monitor -->
+  <g transform="translate(330,110)">
+    <rect x="0" y="0" width="210" height="135" rx="12" fill="#0f0f10" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1.5"/>
+    <rect x="12" y="12" width="186" height="96" rx="8" fill="#141416"/>
+    <path d="M30 40 L60 30 L90 45 L120 35 L150 50 L180 42" stroke="#C6F432" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+    <circle cx="60" cy="30" r="4" fill="#C6F432"/>
+    <circle cx="120" cy="35" r="4" fill="#ffffff"/>
+    <circle cx="180" cy="42" r="4" fill="#C6F432"/>
+    <rect x="90" y="135" width="30" height="18" rx="4" fill="#adaaac" fill-opacity="0.6"/>
+    <rect x="60" y="153" width="90" height="8" rx="4" fill="#ffffff" fill-opacity="0.2"/>
+  </g>
+  <!-- wrench -->
+  <g transform="translate(260,90) rotate(25)">
+    <rect x="0" y="0" width="120" height="12" rx="6" fill="#ffffff" fill-opacity="0.5"/>
+    <circle cx="0" cy="6" r="14" fill="none" stroke="#C6F432" stroke-width="3"/>
+    <circle cx="120" cy="6" r="10" fill="#C6F432" fill-opacity="0.8"/>
+  </g>
+  <!-- leaves -->
+  <g fill="#C6F432" fill-opacity="0.7">
+    <ellipse cx="520" cy="250" rx="26" ry="12" transform="rotate(-30 520 250)"/>
+    <ellipse cx="545" cy="275" rx="20" ry="10" transform="rotate(20 545 275)"/>
+    <ellipse cx="500" cy="275" rx="18" ry="9" transform="rotate(10 500 275)"/>
+  </g>
+  <!-- sparks -->
+  <g fill="#ffffff" fill-opacity="0.8">
+    <circle cx="300" cy="150" r="3"/>
+    <circle cx="315" cy="120" r="2"/>
+    <circle cx="285" cy="125" r="2.5"/>
+  </g>
+</svg>

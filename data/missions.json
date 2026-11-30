@@ -1,0 +1,136 @@
+﻿{
+  "missions": [
+    {
+      "id": "1",
+      "title": "Sauver les ordinateurs",
+      "description": "Réparez et reconditionnez les postes anciens grâce aux systèmes libres légers.",
+      "difficulty": "Facile",
+      "xp": 250,
+      "steps": [
+        {
+          "id": "1",
+          "title": "Pourquoi prolonger la durée de vie d'un ordinateur",
+          "description": "Objectif : comprendre l'intérêt écologique et économique de prolonger l'usage d'un ordinateur. / Explication : remplacer un appareil a un coût financier et environnemental. Prolonger son usage peut réduire les déchets et éviter des achats inutiles, mais la meilleure solution dépend de l'état de l'appareil et du besoin réel. / Activité : observer un ordinateur ancien et lister ce qui fonctionne encore, puis noter les raisons pour lesquelles on souhaite le remplacer. / Résultat attendu : une liste des composants encore utiles et des raisons réelles de remplacement. / À retenir : un ordinateur ancien peut encore être utile. / Pour aller plus loin : démarche NIRD, reconditionnement (source à vérifier)."
+        },
+        {
+          "id": "2",
+          "title": "Les composants principaux et leurs fonctions",
+          "description": "Objectif : identifier les composants essentiels d'un ordinateur. / Explication : le processeur, la mémoire, le stockage, l'écran et la batterie ont des rôles différents. / Activité : avec un enseignant, observer un ordinateur ou un schéma simple, puis associer chaque composant à sa fonction. / Résultat attendu : un tableau composant / fonction. / À retenir : connaître les composants aide à comprendre les pannes. / Pour aller plus loin : documentation technique NIRD (source à vérifier)."
+        },
+        {
+          "id": "3",
+          "title": "Un diagnostic simple et sans risque",
+          "description": "Objectif : repérer les causes fréquentes de lenteur. / Explication : espace de stockage saturé, mises à jour en attente, trop de programmes au démarrage ou batterie faible peuvent ralentir un ordinateur. / Activité : utiliser une fiche de diagnostic sans ouvrir l'appareil : temps de démarrage, espace disponible, bruit, batterie, messages d'erreur. / Résultat attendu : une fiche de diagnostic remplie. / À retenir : un diagnostic simple évite des remplacements inutiles. / Pour aller plus loin : ateliers de reconditionnement NIRD (source à vérifier)."
+        },
+        {
+          "id": "4",
+          "title": "Entretien et réparation : ce qui est possible, et par qui",
+          "description": "Objectif : distinguer l'entretien simple, l'accompagnement et la réparation professionnelle. / Explication : nettoyer, mettre à jour ou sauvegarder des données sont des gestes simples. Remplacer un composant électrique ou ouvrir l'appareil demande une formation. / Activité : classer des actions dans trois catégories : à faire soi-même, avec accompagnement, par un professionnel. / Résultat attendu : un tableau de décision. / À retenir : ne pas ouvrir ni réparer un ordinateur sans formation. / Pour aller plus loin : ressources locales de réparation (source à vérifier)."
+        },
+        {
+          "id": "5",
+          "title": "Réemploi et reconditionnement",
+          "description": "Objectif : différencier réemploi, reconditionnement et recyclage. / Explication : le réemploi prolonge l'usage, le reconditionnement prépare l'appareil pour un nouvel utilisateur, le recyclage récupère des matériaux. / Activité : rechercher un atelier de reconditionnement, une association ou une filière de collecte locale, puis noter les conditions. / Résultat attendu : une fiche de ressources locales. / À retenir : réemployer avant de recycler. / Pour aller plus loin : page reconditionnement NIRD (source à vérifier)."
+        },
+        {
+          "id": "6",
+          "title": "Comparer les solutions avant de remplacer",
+          "description": "Objectif : comparer plusieurs options avant un remplacement. / Explication : réparation, ordinateur reconditionné et ordinateur neuf ont des coûts, des durées de vie et des impacts différents. Le choix dépend de l'état de l'appareil et du besoin réel. / Activité : remplir un tableau comparatif pour un besoin réel : coût, durée de vie estimée, impact, accompagnement nécessaire. / Résultat attendu : une recommandation argumentée. / À retenir : choisir selon le besoin réel, pas par habitude. / Pour aller plus loin : numérique responsable (source à vérifier)."
+        },
+        {
+          "id": "7",
+          "title": "Fiche de bilan pour proposer une action",
+          "description": "Objectif : transformer des observations en proposition d'action pour un établissement. / Explication : une proposition crédible présente le problème, la solution, les ressources, les étapes et les risques. / Activité : rédiger une fiche de bilan avec une action concrète à proposer. / Résultat attendu : une fiche de bilan complète. / À retenir : une action documentée est plus facile à partager. / Pour aller plus loin : démarche NIRD (source à vérifier)."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Découvrir les logiciels libres",
+      "description": "Explorez des alternatives ouvertes et transparentes aux suites propriétaires.",
+      "difficulty": "Intermédiaire",
+      "xp": 400,
+      "steps": [
+        {
+          "id": "1",
+          "title": "Logiciel libre et logiciel propriétaire : la différence",
+          "description": "Objectif : comprendre la différence entre contrôle utilisateur et dépendance à un éditeur. / Explication : un logiciel libre permet d'utiliser, étudier, modifier et partager l'outil. Un logiciel propriétaire impose des restrictions. / Activité : classer des outils quotidiens selon des critères simples : code accessible, modification possible, partage autorisé. / Résultat attendu : un tableau avec les critères retenus. / À retenir : libre ne veut pas dire gratuit, et gratuit ne veut pas dire libre. / Pour aller plus loin : définition du logiciel libre sur la source officielle (source à vérifier)."
+        },
+        {
+          "id": "2",
+          "title": "Les quatre libertés fondamentales",
+          "description": "Objectif : mémoriser les quatre libertés du logiciel libre. / Explication : liberté 0 : exécuter le programme pour n'importe quel usage. Liberté 1 : étudier son fonctionnement et le modifier, ce qui nécessite l'accès au code source. Liberté 2 : redistribuer des copies. Liberté 3 : distribuer des versions modifiées, ce qui nécessite également l'accès au code source pour étudier et modifier le programme. / Activité : associer chaque liberté à un exemple simple de la vie scolaire ou familiale. / Résultat attendu : une fiche des quatre libertés. / À retenir : l'accès au code source est nécessaire pour les libertés 1 et 3. / Pour aller plus loin : https://www.gnu.org/philosophy/free-sw.html (source à vérifier)."
+        },
+        {
+          "id": "3",
+          "title": "Le rôle des licences libres",
+          "description": "Objectif : comprendre qu'une licence définit les droits d'usage. / Explication : une licence précise ce qu'il est possible de faire avec un logiciel. Certaines exigent de partager les modifications. / Activité : lire le nom d'une licence et noter ce qu'elle semble autoriser ou interdire, sans interprétation juridique. / Résultat attendu : un tableau licence / droits apparents. / À retenir : la licence doit être vérifiée sur la source officielle. / Pour aller plus loin : site officiel du logiciel concerné (source à vérifier)."
+        },
+        {
+          "id": "4",
+          "title": "Exemples réels de logiciels libres",
+          "description": "Objectif : connaître des alternatives libres pour des usages courants. / Explication : navigateur, suite bureautique, système d'exploitation, retouche d'image ou visioconférence peuvent avoir des alternatives libres. / Activité : pour chaque besoin, trouver une alternative libre et noter sa source officielle. / Résultat attendu : une liste de solutions par usage. / À retenir : le choix dépend du besoin, de la compatibilité et de l'accompagnement. / Pour aller plus loin : listes de logiciels NIRD (source à vérifier)."
+        },
+        {
+          "id": "5",
+          "title": "Formats ouverts et interopérabilité",
+          "description": "Objectif : comprendre le rôle des formats de fichiers. / Explication : un format ouvert est documenté publiquement et peut être implémenté par plusieurs outils. L'interopérabilité dépend aussi des implémentations, des versions et du contexte d'usage. Un format propriétaire peut parfois être documenté ou lisible par d'autres outils, mais il reste contrôlé par un éditeur. / Activité : identifier des extensions de fichiers courantes et tester leur ouverture avec au moins deux outils. / Résultat attendu : un tableau formats / risques / alternatives. / À retenir : format ouvert et compatibilité universelle ne sont pas synonymes. / Pour aller plus loin : documentation NIRD sur les outils (source à vérifier)."
+        },
+        {
+          "id": "6",
+          "title": "Comparaison simple entre plusieurs solutions",
+          "description": "Objectif : comparer des solutions selon des critères pédagogiques. / Explication : fonctionnalités, coût, données, autonomie, accompagnement et compatibilité sont des critères utiles. / Activité : remplir un tableau comparatif pour un besoin précis de classe ou d'établissement. / Résultat attendu : un choix argumenté. / À retenir : la meilleure solution dépend du contexte. / Pour aller plus loin : vérifier les sources officielles des outils comparés."
+        },
+        {
+          "id": "7",
+          "title": "Proposition d'utilisation de logiciels libres dans un établissement",
+          "description": "Objectif : rédiger une proposition réaliste et progressive. / Explication : une migration réussie prévoit des étapes, un accompagnement et une évaluation. / Activité : rédiger une fiche de proposition pour un usage précis : objectif, outils, étapes, accompagnement, risques. / Résultat attendu : une proposition complète. / À retenir : migrer progressivement et avec accompagnement. / Pour aller plus loin : démarche NIRD (source à vérifier)."
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Protéger les données de l'école",
+      "description": "Apprenez à sécuriser la vie privée des élèves, des enseignants et des familles.",
+      "difficulty": "Avancé",
+      "xp": 550,
+      "steps": [
+        {
+          "id": "1",
+          "title": "Identifier les données personnelles en contexte scolaire",
+          "description": "Objectif : reconnaître les données personnelles dans un établissement. / Explication : une donnée personnelle concerne une personne identifiée ou identifiable. Certaines données constituent des catégories particulières au sens du RGPD. Toutes les données personnelles ne sont pas des données sensibles. / Activité : classer des exemples fictifs en données personnelles, catégories particulières au sens du RGPD, ou non personnelles. / Résultat attendu : un tableau de classification. / À retenir : minimiser les données collectées. / Pour aller plus loin : https://www.cnil.fr/fr/definition/donnee-personnelle (source à vérifier)."
+        },
+        {
+          "id": "2",
+          "title": "Les risques d'une collecte excessive",
+          "description": "Objectif : comprendre les conséquences d'une collecte non nécessaire. / Explication : fuite, profilage, dépendance, perte de confiance et difficultés de gestion peuvent résulter d'une collecte excessive. / Activité : analyser un formulaire fictif et supprimer les champs inutiles. / Résultat attendu : un formulaire réduit et justifié. / À retenir : collecter seulement le nécessaire. / Pour aller plus loin : bonnes pratiques CNIL (source à vérifier)."
+        },
+        {
+          "id": "3",
+          "title": "Les principes de protection de la vie privée",
+          "description": "Objectif : connaître les principes fondamentaux de protection des données. / Explication : finalité, minimisation, sécurité et droits des personnes sont des repères essentiels. / Activité : vérifier une liste d'outils selon ces principes. / Résultat attendu : une grille d'évaluation. / À retenir : la protection des données est un processus continu. / Pour aller plus loin : ressources CNIL (source à vérifier)."
+        },
+        {
+          "id": "4",
+          "title": "Créer et utiliser des mots de passe robustes",
+          "description": "Objectif : adopter des pratiques sûres pour les mots de passe. / Explication : longueur, unicité, gestionnaire de mots de passe et double authentification renforcent la sécurité. / Activité : créer une méthode de mot de passe fictif sans révéler de vrai mot de passe. / Résultat attendu : une méthode notée et réutilisable. / À retenir : ne jamais réutiliser un mot de passe. / Pour aller plus loin : sécurité numérique CNIL (source à vérifier)."
+        },
+        {
+          "id": "5",
+          "title": "Partage de fichiers et services cloud : les risques",
+          "description": "Objectif : identifier les risques liés au partage de fichiers. / Explication : liens publics, stockage externe et accès non maîtrisés peuvent exposer des données. / Activité : analyser un scénario de partage et proposer une configuration plus sûre. / Résultat attendu : une liste de bonnes pratiques. / À retenir : contrôler les accès et les durées de partage. / Pour aller plus loin : outils collaboratifs CNIL (source à vérifier)."
+        },
+        {
+          "id": "6",
+          "title": "Messages suspects et tentatives de fraude",
+          "description": "Objectif : reconnaître une tentative de fraude et adopter les bons réflexes. / Explication : un message suspect se repère par plusieurs indices : adresse de l'expéditeur, adresse réelle du lien, demande inhabituelle, urgence artificielle, demande d'identifiants ou de données, contexte du message. Les fautes d'orthographe peuvent aider, mais ne suffisent pas. / Activité : examiner des messages fictifs, classer les indices repérés, puis expliquer comment vérifier une demande par un canal indépendant. Ne jamais cliquer sur un lien suspect. / Résultat attendu : des critères de détection et une procédure de vérification. / À retenir : vérifier par un canal indépendant avant d'agir. / Pour aller plus loin : ressources CNIL sur la sécurité numérique (source à vérifier)."
+        },
+        {
+          "id": "7",
+          "title": "Bilan des bonnes pratiques pour un établissement",
+          "description": "Objectif : synthétiser un plan d'action pour l'établissement. / Explication : gouvernance, choix des outils, formation, sauvegarde et minimisation forment un ensemble cohérent. / Activité : rédiger un bilan avec cinq actions prioritaires. / Résultat attendu : un plan d'action. / À retenir : la protection des données concerne toute la communauté éducative. / Pour aller plus loin : ressources CNIL pour l'éducation (source à vérifier)."
+        }
+      ]
+    }
+  ]
+}

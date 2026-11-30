@@ -1,0 +1,243 @@
+{
+  "version": "2.0",
+  "compatibilite": "js/simulateur.js utilise uniquement id, title, situation, choices[].id, choices[].label, choices[].consequence et choices[].result. Les autres champs sont ajoutés sans effet sur l'affichage actuel.",
+  "scenarios": [
+    {
+      "id": "1",
+      "title": "L'ordinateur de la salle 12",
+      "niveau": "Débutant",
+      "duree": "8 à 10 minutes",
+      "pilier": "Numérique durable",
+      "mission": {
+        "id": "1",
+        "titre": "Sauver les ordinateurs"
+      },
+      "situation": "L'ordinateur de la salle 12 a été installé en 2016. Il fonctionne encore, mais il est devenu lent pour les activités de classe. L'établissement dispose d'un budget limité et doit préparer la rentrée dans trois semaines.",
+      "tension": "Faut-il prolonger la vie de cette machine, la remplacer par un appareil reconditionné ou acheter du neuf, alors que la cause exacte de la lenteur n'est pas encore connue ?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Faire diagnostiquer puis réparer ou améliorer l'ordinateur",
+          "avantage": "Coût le plus faible quand la cause de la lenteur est identifiée : mémoire insuffisante, disque saturé, logiciels trop lourds ou système à réinstaller.",
+          "limite": "Le résultat dépend du diagnostic et de la disponibilité des pièces ; une machine de 2016 peut rester limitée pour des usages exigeants, et l'intervention prend du temps avant la rentrée.",
+          "consequence": "Réparer ou ajouter un composant évite la fabrication d'un appareil neuf : la coque, l'écran, le clavier et l'alimentation déjà produits restent en service, et l'impact de fabrication n'est pas reporté sur un nouvel achat. Cet effet dépend de la durée d'utilisation restante : si la machine est remplacée un an plus tard, le gain est faible. Une réparation sur un composant introuvable, ou sur un appareil dont les logiciels requis ne sont plus compatibles, peut aussi mobiliser du temps et de l'argent sans résoudre l'usage.",
+          "result": "Pertinent si le diagnostic montre une cause réparable et si l'appareil peut encore couvrir les usages de classe plusieurs années. À écarter si la réparation approche le prix d'un remplacement ou ne règle le problème que pour quelques mois.",
+          "source": {
+            "organisme": "ADEME",
+            "titre": "Numérique responsable : accélérez le passage à la sobriété",
+            "url": "https://agirpourlatransition.ademe.fr/collectivites/conseils/gestion-collectivite/numerique-responsable"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Acheter un ordinateur reconditionné adapté aux usages pédagogiques",
+          "avantage": "Appareil déjà fabriqué, testé et garanti, souvent moins cher et disponible rapidement, suffisant pour la bureautique, la navigation et les outils de classe.",
+          "limite": "Performances et état dépendent du stock disponible ; il faut vérifier la garantie, l'origine des pièces, l'état de la batterie et la compatibilité avec les logiciels de l'établissement.",
+          "consequence": "Un appareil reconditionné évite la fabrication d'un appareil neuf : il prolonge l'usage de matières déjà extraites et de composants déjà produits. L'ADEME chiffre, pour un ordinateur portable reconditionné substitué à un portable neuf, une économie de 127 kg de matières par année d'utilisation ; ce repère dépend du modèle, des hypothèses de durée de vie et du type d'appareil de l'étude, et ne se transpose pas tel quel à tous les ordinateurs. Le bénéfice réel dépend aussi de la qualité du reconditionnement : pièces neuves ou de seconde main, accessoires neufs ajoutés, durée d'utilisation effective.",
+          "result": "Pertinent quand le besoin est modéré, que le stock propose un modèle adapté et que la garantie couvre la durée d'utilisation prévue. Moins pertinent si l'usage exige des performances que l'offre reconditionnée ne couvre pas.",
+          "source": {
+            "organisme": "ADEME",
+            "titre": "Reconditionnement des produits : connaître et améliorer les pratiques (2022)",
+            "url": "https://www.ademe.fr/presse/communique-national/reconditionnement-des-produits-connaitre-et-ameliorer-les-pratiques-pour-augmenter-les-benefices-environnementaux"
+          }
+        },
+        {
+          "id": "c",
+          "label": "Acheter un ordinateur neuf avec une garantie adaptée",
+          "avantage": "Équipement récent, performances prévisibles, garantie longue et pièces disponibles : le choix le plus simple à sécuriser avant une rentrée.",
+          "limite": "Coût d'achat plus élevé et impact de fabrication concentré au moment de l'achat ; le budget consommé ne pourra pas servir à autre chose, notamment à l'accompagnement ou à la maintenance.",
+          "consequence": "La fabrication concentre l'essentiel de l'impact environnemental d'un ordinateur : produire l'appareil mobilise des matières premières et de l'énergie avant le premier usage, alors que la phase d'utilisation pèse moins. Acheter neuf ajoute donc un appareil au parc au lieu de prolonger un appareil existant. Ce choix se justifie quand l'usage ne peut pas être couvert autrement : logiciels lourds, exigence de garantie ou de continuité de service, ou machine réellement en fin de vie.",
+          "result": "Pertinent si le besoin réel dépasse ce que la réparation ou le reconditionné peuvent offrir, ou si la garantie et la durée de service sont déterminantes. À éviter par réflexe, sans avoir évalué les deux autres voies.",
+          "source": {
+            "organisme": "Arcep et ADEME",
+            "titre": "Étude sur l'empreinte environnementale du numérique en 2020, 2030 et 2050",
+            "url": "https://www.arcep.fr/la-regulation/grands-dossiers-thematiques-transverses/lempreinte-environnementale-du-numerique/etude-ademe-arcep-empreinte-environnemental-numerique-2020-2030-2050.html"
+          }
+        }
+      ],
+      "critereArbitrage": "Décider dans cet ordre : diagnostic de la panne, besoins réels des usages de classe, coût total sur la durée d'utilisation (achat, réparation, maintenance), disponibilité des pièces et compatibilité des logiciels, durée d'utilisation attendue. Un choix n'est pertinent que pour un diagnostic et un besoin donnés.",
+      "questionReflexion": "Avant de remplacer un appareil, quelle information vous manque-t-il le plus souvent pour décider ?",
+      "aRetenir": "Le remplacement n'est pas la première étape : le diagnostic l'est. Réparer, acheter reconditionné ou acheter neuf sont trois réponses possibles à trois situations différentes.",
+      "sources": [
+        {
+          "organisme": "ADEME",
+          "titre": "Reconditionnement des produits : connaître et améliorer les pratiques pour augmenter les bénéfices environnementaux (communiqué, 2022)",
+          "url": "https://www.ademe.fr/presse/communique-national/reconditionnement-des-produits-connaitre-et-ameliorer-les-pratiques-pour-augmenter-les-benefices-environnementaux"
+        },
+        {
+          "organisme": "ADEME",
+          "titre": "Numérique responsable : accélérez le passage à la sobriété",
+          "url": "https://agirpourlatransition.ademe.fr/collectivites/conseils/gestion-collectivite/numerique-responsable"
+        },
+        {
+          "organisme": "Arcep et ADEME",
+          "titre": "Étude sur l'empreinte environnementale du numérique en 2020, 2030 et 2050",
+          "url": "https://www.arcep.fr/la-regulation/grands-dossiers-thematiques-transverses/lempreinte-environnementale-du-numerique/etude-ademe-arcep-empreinte-environnemental-numerique-2020-2030-2050.html"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Où dorment les données de l'école ?",
+      "niveau": "Intermédiaire",
+      "duree": "10 à 12 minutes",
+      "pilier": "Numérique responsable",
+      "mission": {
+        "id": "3",
+        "titre": "Protéger les données de l'école"
+      },
+      "situation": "Une classe souhaite partager des documents et des travaux d'élèves. La collectivité met à disposition un espace de travail numérique (ENT). Une solution grand public gratuite est également connue des enseignants. L'équipe doit étudier les options avec les acteurs responsables, notamment le délégué à la protection des données (DPD).",
+      "tension": "Comment choisir un service de partage sans confondre « gratuit », « libre » et « protecteur », alors que tous les documents ne contiennent pas de données sensibles et que la responsabilité de l'établissement reste engagée dans tous les cas ?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Utiliser le service grand public gratuit après vérification",
+          "avantage": "Prise en main immédiate, gratuite, déjà connue des enseignants et parfois des familles : aucun déploiement technique à prévoir.",
+          "limite": "Conditions d'utilisation rarement lues, finalités larges, sous-traitants et transferts hors Union européenne possibles, accès et durée de conservation à vérifier ; le compte est souvent personnel, ce qui brouille la responsabilité de l'établissement.",
+          "consequence": "Un service gratuit n'est pas un service sans contrepartie : le fournisseur définit ses finalités, peut recourir à des sous-traitants et héberger les données hors de l'Union européenne, avec des risques d'accès par des États tiers. La protection dépend alors du contrat, des réglages, des habilitations et de la nature des documents déposés, pas du prix. Utiliser un compte personnel pour des travaux d'élèves fait sortir ces données du cadre de l'établissement et rend les vérifications plus difficiles à tracer.",
+          "result": "Envisageable pour des documents sans donnée personnelle, ou après vérification complète des conditions, des finalités, de l'hébergement, des accès et de la suppression, avec l'accord du DPD. Risqué comme solution par défaut pour des travaux nominatifs.",
+          "source": {
+            "organisme": "CNIL",
+            "titre": "Enseignement du premier et du second degrés : outils collaboratifs en ligne",
+            "url": "https://www.cnil.fr/fr/enseignement-premier-second-degres-bonnes-pratiques-outils-collaboratifs"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Utiliser le service institutionnel de l'ENT",
+          "avantage": "Cadre déjà négocié par la collectivité, comptes nominatifs gérés, données rattachées à l'établissement et interlocuteur identifié en cas de problème.",
+          "limite": "Périmètre parfois limité (taille de stockage, fonctions, partage externe), dépendance à la collectivité pour les évolutions, et vérifications à refaire : l'ENT peut lui-même recourir à un hébergeur ou à des sous-traitants.",
+          "consequence": "L'ENT ne garantit pas automatiquement la protection : il fournit un cadre contractuel et des habilitations, mais les finalités, le lieu d'hébergement, les sous-traitants et les transferts doivent être connus. Son intérêt est de rendre ces éléments vérifiables et de rattacher l'usage à une organisation identifiée, responsable du service. Ses limites apparaissent quand le besoin dépasse le périmètre prévu : les utilisateurs se rabattent alors sur des outils personnels, et les données sortent du cadre sans que personne ne le sache.",
+          "result": "Souvent le point de départ le plus solide pour des travaux d'élèves, à condition de vérifier le périmètre et les conditions et de former les utilisateurs. À compléter si le service ne couvre pas le besoin.",
+          "source": {
+            "organisme": "Ministère de l'Éducation nationale",
+            "titre": "Doctrine technique du numérique pour l'éducation",
+            "url": "https://www.education.gouv.fr/sites/default/files/document/439539.pdf"
+          }
+        },
+        {
+          "id": "c",
+          "label": "Héberger la solution sur l'infrastructure de la collectivité",
+          "avantage": "Maîtrise de l'hébergement, des sauvegardes et des accès : les données restent sur une infrastructure choisie et administrée par la collectivité.",
+          "limite": "Suppose des compétences en administration, des sauvegardes testées, des mises à jour suivies et une astreinte ; sans ces moyens, la sécurité peut être inférieure à celle d'un service hébergé par un professionnel.",
+          "consequence": "L'auto-hébergement déplace la responsabilité opérationnelle vers la collectivité : elle doit assurer la disponibilité, les sauvegardes, les correctifs de sécurité et la gestion des comptes. La CNIL rappelle que ce choix dépend des connaissances en sécurité disponibles et qu'il crée ses propres risques. Il ne garantit donc pas la sécurité par lui-même, mais il rend possible un contrôle réel lorsque les moyens humains et techniques existent.",
+          "result": "Pertinent si la collectivité dispose des compétences, des ressources et des procédures, et si le volume ou la sensibilité des données le justifient. À écarter si personne ne peut assurer la maintenance, les mises à jour et les sauvegardes.",
+          "source": {
+            "organisme": "CNIL",
+            "titre": "Faire un choix éclairé de son architecture",
+            "url": "https://www.cnil.fr/fr/faire-un-choix-eclaire-de-son-architecture"
+          }
+        }
+      ],
+      "critereArbitrage": "Comparer les options sur : finalités du traitement, nature des documents (données personnelles ou non), personnes ayant accès, contrat et sous-traitants, lieu d'hébergement et transferts, sauvegardes et restauration, compétences disponibles. La décision se prend avec le DPD et la collectivité, pas seul dans une classe.",
+      "questionReflexion": "Si un service est gratuit, qui finance l'infrastructure, et à quelles conditions les données sont-elles conservées et accessibles ?",
+      "aRetenir": "La protection des données dépend des conditions d'hébergement, du contrat, des accès et des finalités, et non du caractère libre, gratuit ou propriétaire de l'outil.",
+      "sources": [
+        {
+          "organisme": "CNIL",
+          "titre": "Enseignement du premier et du second degrés : les règles et bonnes pratiques pour utiliser les outils collaboratifs en ligne",
+          "url": "https://www.cnil.fr/fr/enseignement-premier-second-degres-bonnes-pratiques-outils-collaboratifs"
+        },
+        {
+          "organisme": "CNIL",
+          "titre": "Sécurité : Cloud, informatique en nuage",
+          "url": "https://www.cnil.fr/fr/securite-cloud-informatique-en-nuage"
+        },
+        {
+          "organisme": "CNIL",
+          "titre": "Faire un choix éclairé de son architecture",
+          "url": "https://www.cnil.fr/fr/faire-un-choix-eclaire-de-son-architecture"
+        },
+        {
+          "organisme": "ANSSI",
+          "titre": "FAQ sur les recommandations pour l'hébergement des SI sensibles dans le cloud",
+          "url": "https://cyber.gouv.fr/enjeux-technologiques/cloud/faq-recommandations-hebergement-cloud"
+        },
+        {
+          "organisme": "Ministère de l'Éducation nationale",
+          "titre": "Doctrine technique du numérique pour l'éducation",
+          "url": "https://www.education.gouv.fr/sites/default/files/document/439539.pdf"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "La fin de vie du parc informatique",
+      "niveau": "Débutant",
+      "duree": "8 à 10 minutes",
+      "pilier": "Numérique durable",
+      "mission": {
+        "id": "1",
+        "titre": "Sauver les ordinateurs"
+      },
+      "situation": "Une école doit se séparer de cinq ordinateurs portables devenus trop lents pour les activités pédagogiques prévues. Ils fonctionnent encore pour des usages simples. L'équipe doit décider de leur destination.",
+      "tension": "Réemploi ou recyclage ? Et que faire des données encore stockées sur les disques avant de laisser partir les machines ?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Effacer les données puis donner à une structure de réemploi",
+          "avantage": "Les appareils repartent pour une seconde vie complète : c'est le niveau le plus favorable de la hiérarchie des modes de traitement.",
+          "limite": "Suppose un état suffisant, un effacement fiable des données et une structure qui accepte le matériel ; le don demande du temps (tri, effacement, transport, convention).",
+          "consequence": "Le réemploi conserve l'appareil entier : aucune fabrication nouvelle, aucun démantèlement, et l'usage se poursuit chez un autre utilisateur. Le décret n° 2023-266, qui encadre le réemploi des matériels informatiques réformés par l'État et les collectivités, rappelle que les bénéfices du réemploi sont supérieurs à ceux du recyclage. Avant la remise, les données doivent être sauvegardées puis effacées de manière appropriée : supprimer des fichiers ne les efface pas réellement, et la CNIL signale qu'un effacement complet d'un disque est difficile sans outil adapté. Le don n'est possible que si la structure de réemploi accepte l'état et le modèle des machines.",
+          "result": "À privilégier quand les appareils fonctionnent encore, que les données sont effacées et qu'un repreneur est identifié. À réorienter vers la filière DEEE si l'une de ces conditions manque.",
+          "source": {
+            "organisme": "Légifrance",
+            "titre": "Décret n° 2023-266 du 12 avril 2023 (réemploi des matériels informatiques réformés)",
+            "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000047439314"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Organiser une reprise par un distributeur ou une filière de collecte",
+          "avantage": "Solution encadrée et gratuite : le distributeur a une obligation de reprise et la filière DEEE organise le transport et le traitement.",
+          "limite": "Conditions de reprise variables selon le canal et la taille des appareils ; la destination réelle n'est pas toujours connue du déposant et le réemploi n'y est pas systématique.",
+          "consequence": "La reprise en magasin ou via une filière de collecte garantit que l'appareil entre dans un circuit traité, avec dépollution des composants dangereux et récupération des matériaux. La destination dépend ensuite de l'état de l'appareil : certains circuits le réorientent vers le réemploi, d'autres vers le recyclage. Cette voie est la plus simple à organiser pour un établissement, mais elle demande de savoir qui reprend, dans quelles conditions, et ce que devient le matériel.",
+          "result": "Pertinent quand l'école n'a pas de repreneur identifié ou veut s'appuyer sur un circuit officiel. Moins favorable que le réemploi direct si les appareils sont encore utilisables.",
+          "source": {
+            "organisme": "Service-Public.fr",
+            "titre": "Déchets d'équipements électriques et électroniques (DEEE ou D3E)",
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31955"
+          }
+        },
+        {
+          "id": "c",
+          "label": "Déposer les appareils en déchèterie (filière DEEE)",
+          "avantage": "Point de collecte local et accessible ; aucun repreneur à trouver et l'appareil est pris en charge par une filière agréée.",
+          "limite": "Opération de recyclage : l'appareil est démantelé, pas réemployé ; l'accueil des professionnels et les modalités de transport varient selon les collectivités.",
+          "consequence": "La déchèterie oriente l'appareil vers la filière DEEE : démantèlement, dépollution, tri des matériaux et recyclage de ce qui peut l'être. C'est une solution sûre pour éviter l'enfouissement et l'incinération non contrôlés, mais elle intervient après la fin de vie : elle récupère des matières au lieu de prolonger un usage. Elle est d'autant plus pertinente que les appareils ne sont plus réemployables.",
+          "result": "Adapté aux appareils hors d'usage ou non repris en réemploi. À éviter comme réflexe pour du matériel encore fonctionnel.",
+          "source": {
+            "organisme": "ADEME",
+            "titre": "Ordinateur ou matériel informatique — Que faire de mes déchets",
+            "url": "https://quefairedemesdechets.ademe.fr/categories/equipements-electriques-electroniques-deee/ordinateur-materiel-informatique"
+          }
+        }
+      ],
+      "critereArbitrage": "Vérifier d'abord l'état réel et la possibilité d'une seconde vie, puis sauvegarder et effacer les données, puis choisir : réemploi si une structure peut reprendre l'appareil dans de bonnes conditions, filière DEEE sinon. Un appareil électrique ne doit jamais être placé avec les ordures ménagères.",
+      "questionReflexion": "Que devient un ordinateur déposé en déchèterie, et qu'aurait-il pu devenir s'il avait été réemployé ?",
+      "aRetenir": "Réemployer d'abord, recycler ensuite. Avant tout départ, les données doivent être sauvegardées puis effacées correctement.",
+      "sources": [
+        {
+          "organisme": "Service-Public.fr",
+          "titre": "Déchets d'équipements électriques et électroniques (DEEE ou D3E)",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31955"
+        },
+        {
+          "organisme": "ADEME",
+          "titre": "Ordinateur ou matériel informatique — Que faire de mes déchets",
+          "url": "https://quefairedemesdechets.ademe.fr/categories/equipements-electriques-electroniques-deee/ordinateur-materiel-informatique"
+        },
+        {
+          "organisme": "Légifrance",
+          "titre": "Décret n° 2023-266 du 12 avril 2023 fixant les objectifs et modalités de réemploi des matériels informatiques réformés",
+          "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000047439314"
+        },
+        {
+          "organisme": "CNIL",
+          "titre": "Effacer ses données d'un ordinateur, d'un téléphone ou d'une tablette avant de s'en séparer",
+          "url": "https://www.cnil.fr/fr/effacer-ses-donnees-dun-ordinateur-dun-telephone-ou-dune-tablette-avant-de-sen-separer"
+        }
+      ]
+    }
+  ]
+}

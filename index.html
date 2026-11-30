@@ -1,0 +1,325 @@
+﻿<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accueil — Le Village Numérique Résistant</title>
+  <meta name="description" content="Découvrez Le Village Numérique Résistant et construisez un numérique plus libre, inclusif, responsable et durable.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+<link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+  <header class="glass-nav">
+    <a href="index.html" class="site-brand" aria-label="Accueil du Village Résistant">
+      <span class="site-brand__logo">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 3L4 8.5V19L12 22L20 19V8.5L12 3Z" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"></path>
+          <path d="M12 3V13M12 13L4 8.5M12 13L20 8.5" stroke="#C6F432" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+          <circle cx="12" cy="13" r="2" fill="#C6F432"></circle>
+        </svg>
+      </span>
+      <span class="site-brand__name">Village <span class="site-brand__accent">Résistant</span></span>
+    </a>
+
+    <nav aria-label="Navigation principale" class="desktop-nav">
+      <a class="nav-link is-active" href="index.html" aria-current="page">Accueil</a>
+      <a class="nav-link" href="pages/village.html">Village</a>
+      <a class="nav-link" href="pages/missions.html">Missions</a>
+      <a class="nav-link" href="pages/quiz.html">Quiz</a>
+      <a class="nav-link" href="pages/badges.html">Badges</a>
+      <a class="nav-link" href="pages/simulateur.html">Simulateur</a>
+      <a class="nav-link" href="pages/solutions.html">Solutions</a>
+      <a class="nav-link" href="pages/communaute.html">Communauté</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn-primary" href="#village-modal">
+        <span>Rejoindre le village</span>
+        <span class="material-symbols-outlined" aria-hidden="true">group_add</span>
+      </a>
+      <button type="button" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg class="menu-toggle__icon" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div id="mobile-menu" class="mobile-menu">
+    <nav aria-label="Navigation mobile">
+      <a href="index.html" aria-current="page">Accueil</a>
+      <a href="pages/village.html">Village</a>
+      <a href="pages/missions.html">Missions</a>
+      <a href="pages/quiz.html">Quiz</a>
+      <a href="pages/badges.html">Badges</a>
+      <a href="pages/simulateur.html">Simulateur</a>
+      <a href="pages/solutions.html">Solutions</a>
+      <a href="pages/communaute.html">Communauté</a>
+      <a class="btn btn-primary" href="#village-modal">Rejoindre le village</a>
+      <button type="button" class="mobile-menu__close">Fermer le menu</button>
+    </nav>
+  </div>
+
+  <div class="page-background" aria-hidden="true">
+    <span class="orb orb--top"></span>
+    <span class="orb orb--left"></span>
+    <span class="orb orb--bottom"></span>
+  </div>
+
+  <main id="main-content">
+    <section id="accueil" class="section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="trust-pill">
+              <span class="trust-pill__dot"></span>
+              <span>Une aventure collective pour un numérique libre.</span>
+            </div>
+
+            <h1 class="hero-title">
+              Et si votre école <span class="hero-accent">reprenait le contrôle</span> de son numérique ?
+            </h1>
+
+            <p class="hero-text">
+              Découvrez comment construire un numérique plus libre, inclusif, responsable et durable. Chaque petit choix peut transformer votre école.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="pages/missions.html">
+                <span>Commencer l'aventure</span>
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a class="btn btn-secondary" href="pages/village.html">Découvrir NIRD</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <span class="hero-glow" aria-hidden="true"></span>
+            <div class="hero-platform">
+              <div class="hero-image">
+                <img src="assets/images/hero-village.svg" alt="Illustration isométrique du Village Numérique Résistant avec école, bâtiments, cube numérique et connexions lumineuses">
+
+            </div>
+
+            <div class="hero-badges">
+              <div class="floating-badge">
+                <span class="material-symbols-outlined floating-badge__icon" aria-hidden="true">terminal</span>
+                <span>Logiciels libres</span>
+              </div>
+              <div class="floating-badge">
+                <span class="material-symbols-outlined floating-badge__icon" aria-hidden="true">verified_user</span>
+                <span>Données protégées</span>
+              </div>
+              <div class="floating-badge">
+                <span class="material-symbols-outlined floating-badge__icon" aria-hidden="true">eco</span>
+                <span>Sobriété numérique</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <section id="nird" class="section">
+      <div class="container">
+        <div class="section-intro">
+          <span class="section-eyebrow">Démarche NIRD</span>
+          <h2 class="section-heading">Les 3 piliers de notre résistance</h2>
+        </div>
+
+        <div class="grid grid-3">
+          <article class="glass-card nird-card">
+            <div class="nird-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <circle cx="14" cy="8" r="3" stroke="#C6F432" stroke-width="1.75"></circle>
+                <path d="M7 14C9.5 13 18.5 13 21 14" stroke="#FFFFFF" stroke-width="1.75" stroke-linecap="round"></path>
+                <path d="M14 13V22M14 22L10 25M14 22L18 25" stroke="#FFFFFF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </div>
+            <h3 class="nird-card__title">Inclusif</h3>
+            <p class="nird-card__text">Le numérique accessible à tous.</p>
+          </article>
+
+          <article class="glass-card nird-card">
+            <div class="nird-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <path d="M14 4L6 7.5V13.5C6 18.5 9.4 23 14 24.5C18.6 23 22 18.5 22 13.5V7.5L14 4Z" stroke="#FFFFFF" stroke-width="1.75" stroke-linejoin="round"></path>
+                <path d="M10.5 14L13 16.5L17.5 11.5" stroke="#C6F432" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </div>
+            <h3 class="nird-card__title">Responsable</h3>
+            <p class="nird-card__text">Respecter les données et les libertés.</p>
+          </article>
+
+          <article class="glass-card nird-card">
+            <div class="nird-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <path d="M14 5C18.97 5 23 9.03 23 14C23 18.97 18.97 23 14 23C9.03 23 5 18.97 5 14" stroke="#FFFFFF" stroke-width="1.75" stroke-linecap="round"></path>
+                <path d="M5 10V14H9" stroke="#C6F432" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path>
+                <circle cx="14" cy="14" r="3" stroke="#C6F432" stroke-width="1.75"></circle>
+              </svg>
+            </div>
+            <h3 class="nird-card__title">Durable</h3>
+            <p class="nird-card__text">Faire durer nos équipements.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="missions" class="section">
+      <div class="container">
+        <div class="section-intro missions-intro">
+          <span class="section-eyebrow">Missions éducatives</span>
+          <h2 class="section-heading">Votre aventure commence ici</h2>
+          <p class="section-text">Relevez des défis concrets dans votre établissement pour libérer vos outils et gagner en autonomie.</p>
+        </div>
+
+        <div class="grid grid-3">
+          <article class="glass-card mission-card">
+            <div class="mission-card__image"><img src="assets/images/mission-computers.svg" alt="Illustration de la mission Sauver les ordinateurs"></div>
+            <div class="mission-card__meta">
+              <div class="mission-card__difficulty" aria-label="Difficulté : 1 sur 3">
+                <span>Difficulté</span>
+                <div class="difficulty-dots">
+                  <span class="difficulty-dot is-active"></span>
+                  <span class="difficulty-dot"></span>
+                  <span class="difficulty-dot"></span>
+                </div>
+              </div>
+              <span class="mission-card__xp">+250 XP</span>
+            </div>
+            <h3 class="mission-card__title">Sauver les ordinateurs</h3>
+            <p class="mission-card__text">Réparez et reconditionnez les postes anciens grâce aux systèmes libres légers.</p>
+            <a class="btn btn-mission" href="pages/missions.html">
+              <span>Découvrir la mission</span>
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <article class="glass-card mission-card">
+            <div class="mission-card__image"><img src="assets/images/mission-software.svg" alt="Illustration de la mission Découvrir les logiciels libres"></div>
+            <div class="mission-card__meta">
+              <div class="mission-card__difficulty" aria-label="Difficulté : 2 sur 3">
+                <span>Difficulté</span>
+                <div class="difficulty-dots">
+                  <span class="difficulty-dot is-active"></span>
+                  <span class="difficulty-dot is-active"></span>
+                  <span class="difficulty-dot"></span>
+                </div>
+              </div>
+              <span class="mission-card__xp">+400 XP</span>
+            </div>
+            <h3 class="mission-card__title">Découvrir les logiciels libres</h3>
+            <p class="mission-card__text">Explorez des alternatives ouvertes et transparentes aux suites propriétaires.</p>
+            <a class="btn btn-mission" href="pages/missions.html">
+              <span>Découvrir la mission</span>
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <article class="glass-card mission-card">
+            <div class="mission-card__image"><img src="assets/images/mission-data.svg" alt="Illustration de la mission Protéger les données de l'école"></div>
+            <div class="mission-card__meta">
+              <div class="mission-card__difficulty" aria-label="Difficulté : 3 sur 3">
+                <span>Difficulté</span>
+                <div class="difficulty-dots">
+                  <span class="difficulty-dot is-active"></span>
+                  <span class="difficulty-dot is-active"></span>
+                  <span class="difficulty-dot is-active"></span>
+                </div>
+              </div>
+              <span class="mission-card__xp">+550 XP</span>
+            </div>
+            <h3 class="mission-card__title">Protéger les données de l'école</h3>
+            <p class="mission-card__text">Apprenez à sécuriser la vie privée des élèves, des enseignants et des familles.</p>
+            <a class="btn btn-mission" href="pages/missions.html">
+              <span>Découvrir la mission</span>
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="communaute" class="section">
+      <div class="container">
+        <div class="community-panel">
+          <div class="grid-12">
+            <div class="col-6">
+              <span class="section-eyebrow">Communauté</span>
+              <h2 class="section-heading">Ensemble, construisons un numérique différent</h2>
+              <p class="section-text">Élèves, enseignants, familles et collectivités unissent leurs forces autour de ressources libres et d'actions locales.</p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="pages/communaute.html">
+                  <span>Rejoindre la communauté</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">group_add</span>
+                </a>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="community-image"><img src="assets/images/community.svg" alt="Villageois réunis autour d'un phare numérique libre et lumineux"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__inner">
+        <div class="site-footer__brand">
+          <span class="site-footer__logo">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 3L4 8.5V19L12 22L20 19V8.5L12 3Z" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"></path>
+              <path d="M12 3V13M12 13L4 8.5M12 13L20 8.5" stroke="#C6F432" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              <circle cx="12" cy="13" r="2" fill="#C6F432"></circle>
+            </svg>
+          </span>
+          <span class="site-footer__name">Village <span class="site-brand__accent">Résistant</span></span>
+        </div>
+
+        <nav aria-label="Liens du pied de page" class="site-footer__nav">
+          <a class="site-footer__link" href="pages/village.html">À propos de NIRD</a>
+          <a class="site-footer__link" href="pages/solutions.html">Solutions libres</a>
+          <a class="site-footer__link" href="pages/communaute.html">Communauté</a>
+          <a class="site-footer__link" href="pages/contribuer.html">Contribuer</a>
+          <span class="site-footer__muted">Mentions légales</span>
+          <span class="site-footer__badge">Licence libre</span>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <div id="village-modal" class="modal" role="dialog" tabindex="-1" aria-modal="true" aria-labelledby="modal-title">
+    <a class="modal__backdrop" href="#" aria-hidden="true" tabindex="-1"></a>
+    <div class="modal__panel">
+      <div class="modal__header">
+        <div class="modal__badges">
+          <span class="modal__badge">Communauté NIRD</span>
+          <span class="modal__badge modal__badge--accent">Accès libre</span>
+        </div>
+        <a class="modal__close" href="#" aria-label="Fermer la fenêtre">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </a>
+      </div>
+      <h2 id="modal-title" class="modal__title">Rejoindre le Village Résistant</h2>
+      <p id="modal-desc" class="modal__text">Engagez votre école, votre classe ou votre famille dans la transition vers un numérique inclusif, responsable et durable.</p>
+      <div class="modal__actions">
+        <a class="btn btn-primary" href="#">Compris</a>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/navigation.js"></script>
+</body>
+</html>

@@ -1,0 +1,1054 @@
+{
+  "themes": [
+    "NIRD et inclusion",
+    "Logiciels libres",
+    "Protection des données",
+    "Sobriété numérique",
+    "Réemploi et réparation",
+    "Gouvernance scolaire",
+    "Sécurité numérique",
+    "Éthique et accessibilité"
+  ],
+  "questions": [
+    {
+      "id": "q-1",
+      "theme": "NIRD et inclusion",
+      "question": "Que signifie le sigle NIRD dans la démarche proposée aux établissements scolaires ?",
+      "choices": [
+        "Numérique Inclusif, Responsable et Durable",
+        "Numérique International, Rapide et Décentralisé",
+        "Nouvelle Informatique, Réseau et Développement",
+        "Numérique Innovant, Réservé et Distribué"
+      ],
+      "answer": 0,
+      "explanation": "Bonne réponse : A. NIRD signifie Numérique Inclusif, Responsable et Durable. B est incorrect : la démarche ne se définit pas par une dimension internationale ou par la rapidité des réseaux. C invente une autre appellation. D contredit notamment l'objectif d'inclusion. Niveau : débutant. Source : démarche NIRD, présentation et définition des trois piliers : https://nird.forge.apps.education.fr/"
+    },
+    {
+      "id": "q-2",
+      "theme": "NIRD et inclusion",
+      "question": "Quels sont les trois piliers de la démarche NIRD ?",
+      "choices": [
+        "Innovation, rentabilité et automatisation",
+        "Inclusion, responsabilité et durabilité",
+        "Informatique, réseau et développement",
+        "Accessibilité, vitesse et stockage"
+      ],
+      "answer": 1,
+      "explanation": "Bonne réponse : B. La démarche repose sur l'inclusion, la responsabilité et la durabilité. A décrit des objectifs économiques ou techniques qui ne constituent pas les trois piliers. C ne correspond pas au sigle. D cite des caractéristiques techniques, mais pas les trois piliers. Niveau : débutant. Source : démarche NIRD : https://nird.forge.apps.education.fr/"
+    },
+    {
+      "id": "q-3",
+      "theme": "NIRD et inclusion",
+      "question": "Quel établissement a inspiré la démarche NIRD par son expérience de projet numérique scolaire ?",
+      "choices": [
+        "Le lycée Carnot de Bruay-la-Buissière",
+        "Le lycée Louis-le-Grand à Paris",
+        "Le lycée Henri-IV à Paris",
+        "Le lycée hôtelier de Lausanne"
+      ],
+      "answer": 0,
+      "explanation": "Bonne réponse : A. Le site NIRD indique que la démarche s'inspire du projet d'établissement du lycée Carnot de Bruay-la-Buissière. B et C ne sont pas les établissements cités comme source d'inspiration. D est situé hors de France et n'est pas mentionné dans cette présentation. Niveau : débutant. Source : démarche NIRD, page d'accueil : https://nird.forge.apps.education.fr/"
+    },
+    {
+      "id": "q-4",
+      "theme": "NIRD et inclusion",
+      "question": "Un établissement installe Linux sur plusieurs ordinateurs anciens. Cette seule action suffit-elle à appliquer toute la démarche NIRD ?",
+      "choices": [
+        "Oui, car NIRD consiste uniquement à remplacer Windows",
+        "Oui, dès que tous les ordinateurs utilisent le même système",
+        "Non, car la démarche comprend aussi des dimensions d'inclusion et de responsabilité",
+        "Non, car NIRD interdit l'utilisation de tout ordinateur récent"
+      ],
+      "answer": 2,
+      "explanation": "Bonne réponse : C. Linux peut contribuer à la durabilité et à la maîtrise des équipements, mais NIRD repose aussi sur l'inclusion et la responsabilité. A et B réduisent abusivement la démarche à un changement de système. D invente une interdiction qui ne figure pas dans la démarche. Niveau : intermédiaire. Source : démarche NIRD, présentation des trois piliers et du choix Linux : https://nird.forge.apps.education.fr/"
+    },
+    {
+      "id": "q-5",
+      "theme": "NIRD et inclusion",
+      "question": "Une école dispose d'ordinateurs encore fonctionnels mais devenus lents. Quelle décision correspond le mieux à une démarche numérique durable ?",
+      "choices": [
+        "Remplacer immédiatement tous les appareils",
+        "Examiner les possibilités de maintenance, de remise à niveau ou de réparation",
+        "Jeter les appareils sans diagnostic",
+        "Acheter systématiquement le modèle le plus récent"
+      ],
+      "answer": 1,
+      "explanation": "Bonne réponse : B. Diagnostiquer, réparer ou remettre à niveau un équipement peut prolonger sa durée d'utilisation et éviter un renouvellement prématuré. A et D privilégient l'achat sans évaluer le besoin. C élimine des appareils sans vérifier s'ils peuvent encore servir. Niveau : débutant. Source : ADEME, conseils pour allonger la durée de vie des équipements numériques : https://agirpourlatransition.ademe.fr/collectivites/conseils/gestion-collectivite/numerique-responsable"
+    },
+    {
+      "id": "q-6",
+      "theme": "NIRD et inclusion",
+      "question": "Un élève ne peut pas utiliser un ordinateur en raison de difficultés visuelles. Quelle réponse pédagogique est la plus adaptée ?",
+      "choices": [
+        "Lui retirer définitivement l'accès aux activités numériques",
+        "Lui demander de suivre exactement les mêmes réglages que les autres",
+        "Supprimer les activités numériques pour toute la classe",
+        "Étudier des adaptations comme l'agrandissement du texte ou un matériel adapté"
+      ],
+      "answer": 3,
+      "explanation": "Bonne réponse : D. L'école inclusive cherche à adapter les supports et les conditions d'apprentissage aux besoins de l'élève. A l'exclut de l'activité. B ignore ses besoins particuliers. C pénalise toute la classe sans résoudre la difficulté individuelle. Niveau : intermédiaire. Source : Ministère de l'Éducation nationale, scolarisation des élèves à besoins éducatifs particuliers : https://www.education.gouv.fr/la-scolarisation-des-eleves-besoins-educatifs-particuliers-452877"
+    },
+    {
+      "id": "q-7",
+      "theme": "NIRD et inclusion",
+      "question": "Pourquoi la démarche NIRD encourage-t-elle la mobilisation de plusieurs acteurs d'un établissement ?",
+      "choices": [
+        "Pour confier toutes les décisions à un seul fournisseur",
+        "Pour supprimer le rôle des enseignants",
+        "Parce que les changements techniques, pédagogiques et organisationnels nécessitent une coopération",
+        "Pour empêcher les collectivités de participer aux projets"
+      ],
+      "answer": 2,
+      "explanation": "Bonne réponse : C. La démarche suppose une coordination entre équipes éducatives, collectivités et institution pour construire des choix cohérents et durables. A concentre abusivement le pouvoir chez un fournisseur. B écarte les enseignants alors que la démarche est issue d'un collectif enseignant. D contredit le rôle possible des collectivités. Niveau : intermédiaire. Source : démarche NIRD, page « Pourquoi la démarche ? » : https://nird.forge.apps.education.fr/pourquoi/"
+    },
+    {
+      "id": "q-8",
+      "theme": "NIRD et inclusion",
+      "question": "Quel type d'activité est présenté dans la démarche NIRD comme une manière concrète d'impliquer les élèves dans la durabilité numérique ?",
+      "choices": [
+        "Remplacer tous les cours par des jeux vidéo",
+        "Acheter uniquement des appareils neufs",
+        "Interdire aux élèves de toucher au matériel informatique",
+        "Participer à des activités de reconditionnement d'ordinateurs"
+      ],
+      "answer": 3,
+      "explanation": "Bonne réponse : D. Le site NIRD présente des exemples de reconditionnement réalisé avec la participation d'élèves, notamment au lycée Carnot. A ne correspond pas à l'objectif. B privilégie le renouvellement. C empêche l'apprentissage pratique et la participation. Niveau : intermédiaire. Source : démarche NIRD et établissements pilotes : https://nird.forge.apps.education.fr/pilotes/"
+    },
+    {
+      "id": "q-9",
+      "theme": "NIRD et inclusion",
+      "question": "Quel est le statut institutionnel annoncé par le site de la démarche NIRD ?",
+      "choices": [
+        "Une obligation réglementaire imposée à toutes les écoles",
+        "Un label européen obligatoire",
+        "Une certification délivrée automatiquement aux établissements",
+        "Une démarche spontanée issue du terrain, sans reconnaissance officielle annoncée par le site"
+      ],
+      "answer": 3,
+      "explanation": "Bonne réponse : D. Le site présente NIRD comme une démarche spontanée portée par un collectif enseignant et précise qu'elle ne dispose pas, à ce stade, d'une reconnaissance ou légitimité officielle. A, B et C lui attribuent un statut obligatoire ou une certification que le site ne revendique pas. Niveau : intermédiaire. Source : démarche NIRD, page d'accueil : https://nird.forge.apps.education.fr/"
+    },
+    {
+      "id": "q-10",
+      "theme": "NIRD et inclusion",
+      "question": "Quel objectif correspond le mieux au pilier « Inclusion » de la démarche NIRD ?",
+      "choices": [
+        "Réserver les outils numériques aux élèves les plus avancés",
+        "Réduire les obstacles d'accès au numérique et favoriser une participation équitable",
+        "Imposer un seul modèle d'ordinateur à tous les élèves",
+        "Remplacer l'accompagnement humain par des logiciels"
+      ],
+      "answer": 1,
+      "explanation": "Bonne réponse : B. L'inclusion vise notamment l'accès équitable au numérique et la réduction de la fracture numérique. A crée une exclusion. C confond égalité avec uniformité et ne tient pas compte des besoins. D écarte l'accompagnement humain au lieu de le soutenir. Niveau : débutant. Source : démarche NIRD, définition du pilier Inclusion : https://nird.forge.apps.education.fr/"
+    },
+    {
+      "id": "q-11",
+      "theme": "Logiciels libres",
+      "question": "Selon la Free Software Foundation, combien de libertés essentielles caractérisent un logiciel libre ?",
+      "choices": [
+        "Deux",
+        "Trois",
+        "Quatre",
+        "Six"
+      ],
+      "answer": 2,
+      "explanation": "Bonne réponse : C. La définition GNU présente quatre libertés essentielles, numérotées de 0 à 3. A et B en oublient une ou plusieurs. D ajoute des libertés qui ne font pas partie de cette liste officielle. Niveau : débutant. Source : GNU, définition du logiciel libre : https://www.gnu.org/philosophy/free-sw.html"
+    },
+    {
+      "id": "q-12",
+      "theme": "Logiciels libres",
+      "question": "Quelle liberté permet d'étudier le fonctionnement d'un logiciel et de le modifier selon ses besoins ?",
+      "choices": [
+        "La liberté 0",
+        "La liberté 1",
+        "La liberté 2",
+        "La liberté 3"
+      ],
+      "answer": 1,
+      "explanation": "Bonne réponse : B. La liberté 1 autorise l'étude du fonctionnement du programme et sa modification ; l'accès au code source est une condition préalable. A concerne l'exécution du programme. C concerne la redistribution de copies. D concerne la distribution de versions modifiées. Niveau : débutant. Source : GNU, les quatre libertés : https://www.gnu.org/philosophy/free-sw.html"
+    },
+    {
+      "id": "q-13",
+      "theme": "Logiciels libres",
+      "question": "Une administration souhaite utiliser un logiciel libre pour un service professionnel. Quelle affirmation est correcte concernant la liberté 0 ?",
+      "choices": [
+        "Elle autorise l'exécution du programme pour tout usage, y compris professionnel",
+        "Elle impose de demander l'autorisation du développeur pour chaque utilisation",
+        "Elle interdit l'utilisation du logiciel dans une organisation commerciale",
+        "Elle garantit que le logiciel ne coûte jamais d'argent"
+      ],
+      "answer": 0,
+      "explanation": "Bonne réponse : A. La liberté 0 permet d'exécuter le programme comme on le souhaite, pour tout objectif. B et C ajoutent des restrictions incompatibles avec cette liberté. D confond liberté et gratuité : un logiciel libre peut être vendu. Niveau : intermédiaire. Source : GNU, définition du logiciel libre : https://www.gnu.org/philosophy/free-sw.html"
+    },
+    {
+      "id": "q-14",
+      "theme": "Logiciels libres",
+      "question": "Quel principe est associé au copyleft de la licence GNU GPL lorsqu'une version modifiée est distribuée ?",
+      "choices": [
+        "La suppression obligatoire de toute mention des auteurs",
+        "L'interdiction de modifier le logiciel",
+        "L'obligation de rendre le logiciel payant",
+        "Le maintien des libertés prévues par la licence pour les versions distribuées, selon ses conditions"
+      ],
+      "answer": 3,
+      "explanation": "Bonne réponse : D. Le copyleft vise à préserver les libertés dans les versions modifiées distribuées, en imposant le respect des conditions de la licence. A n'est pas une exigence de la GPL. B contredit le droit de modification. C est faux : la GPL permet la distribution commerciale. Niveau : avancé. Source : GNU, texte de la GPL version 3 : https://www.gnu.org/licenses/gpl-3.0.html"
+    },
+    {
+      "id": "q-15",
+      "theme": "Logiciels libres",
+      "question": "Quelle affirmation décrit correctement la relation entre logiciel libre et prix ?",
+      "choices": [
+        "Un logiciel libre doit obligatoirement être gratuit",
+        "Un logiciel libre peut être vendu, tout en respectant les libertés accordées aux utilisateurs",
+        "Un logiciel libre ne peut être utilisé que par des associations",
+        "Un logiciel libre ne peut jamais proposer de support payant"
+      ],
+      "answer": 1,
+      "explanation": "Bonne réponse : B. La liberté concerne les droits d'utilisation, d'étude, de modification et de redistribution, pas l'absence de prix. A confond libre et gratuit. C invente une restriction d'utilisation. D est faux : un support professionnel peut être payant. Niveau : débutant. Source : GNU, « Free software can be commercial » : https://www.gnu.org/philosophy/free-sw.html"
+    },
+    {
+      "id": "q-16",
+      "theme": "Logiciels libres",
+      "question": "Pourquoi l'accès au code source est-il important pour la liberté d'étudier et de modifier un logiciel ?",
+      "choices": [
+        "Il permet uniquement de changer le logo du programme",
+        "Il garantit automatiquement que le programme ne contient aucune erreur",
+        "Il remplace la nécessité de comprendre le fonctionnement du logiciel",
+        "Il donne accès à la forme du programme utilisée pour comprendre son fonctionnement et effectuer des modifications"
+      ],
+      "answer": 3,
+      "explanation": "Bonne réponse : D. Le code source est la forme du programme prévue pour être étudiée et modifiée. A réduit abusivement son rôle. B est faux : un code accessible peut toujours contenir des erreurs. C confond accès au code et compréhension effective. Niveau : intermédiaire. Source : GNU, liberté 1 et accès au code source : https://www.gnu.org/philosophy/free-sw.html"
+    },
+    {
+      "id": "q-17",
+      "theme": "Logiciels libres",
+      "question": "Quelle liberté permet à un utilisateur de partager une copie identique d'un logiciel libre avec un collègue ?",
+      "choices": [
+        "La liberté 0",
+        "La liberté 1",
+        "La liberté 2",
+        "La liberté 3"
+      ],
+      "answer": 2,
+      "explanation": "Bonne réponse : C. La liberté 2 permet de redistribuer des copies afin d'aider d'autres personnes. A concerne l'exécution. B concerne l'étude et la modification. D concerne la distribution de versions modifiées. Niveau : débutant. Source : GNU, les quatre libertés : https://www.gnu.org/philosophy/free-sw.html"
+    },
+    {
+      "id": "q-18",
+      "theme": "Logiciels libres",
+      "question": "Quel avantage l'accès au code source peut-il apporter à une organisation qui souhaite évaluer un logiciel ?",
+      "choices": [
+        "Il garantit automatiquement l'absence de vulnérabilités",
+        "Il supprime le besoin de mises à jour",
+        "Il garantit que tous les utilisateurs savent programmer",
+        "Il permet à des personnes compétentes d'examiner le code, sans garantir à lui seul l'absence de défauts"
+      ],
+      "answer": 3,
+      "explanation": "Bonne réponse : D. L'accès au code rend possible son examen indépendant, mais la qualité de l'audit dépend des compétences, des moyens et du travail réellement effectué. A transforme une possibilité en garantie absolue. B est faux : les logiciels libres doivent aussi être maintenus. C est faux : leur utilisation ne suppose pas de savoir programmer. Niveau : avancé. Source : GNU, accès au code source et liberté d'étude : https://www.gnu.org/philosophy/free-sw.html"
+    },
+    {
+      "id": "q-19",
+      "theme": "Logiciels libres",
+      "question": "Une enseignante souhaite publier un cours que d'autres enseignants pourront consulter, adapter et redistribuer. Quelle démarche est la plus appropriée ?",
+      "choices": [
+        "Choisir une licence ouverte adaptée et vérifier les droits sur les contenus utilisés",
+        "Publier le document sans préciser les conditions de réutilisation",
+        "Supprimer les noms des auteurs pour rendre automatiquement le document libre",
+        "Interdire toute adaptation tout en affirmant que la ressource est librement modifiable"
+      ],
+      "answer": 0,
+      "explanation": "Bonne réponse : A. Une ressource éducative libre doit être dans le domaine public ou publiée sous une licence ouverte qui autorise les usages annoncés. B laisse les permissions incertaines. C ne supprime pas les droits d'auteur. D est contradictoire avec la possibilité d'adaptation. Niveau : intermédiaire. Source : UNESCO, définition des ressources éducatives libres : https://www.unesco.org/fr/open-educational-resources"
+    },
+    {
+      "id": "q-20",
+      "theme": "Logiciels libres",
+      "question": "Que prévoit l'article 16 de la loi française du 7 octobre 2016 pour une République numérique concernant les systèmes d'information des administrations ?",
+      "choices": [
+        "Il impose à toutes les administrations de publier gratuitement tous leurs logiciels",
+        "Il interdit l'utilisation de logiciels propriétaires dans tous les services publics",
+        "Il encourage l'utilisation de logiciels libres et de formats ouverts, tout en visant la maîtrise et la pérennité des systèmes d'information",
+        "Il oblige chaque citoyen à utiliser Linux"
+      ],
+      "answer": 2,
+      "explanation": "Bonne réponse : C. L'article 16 demande aux administrations concernées de préserver la maîtrise, la pérennité et l'indépendance de leurs systèmes et encourage les logiciels libres et les formats ouverts. A et B transforment cet encouragement en obligations générales qui ne figurent pas dans le texte. D n'est pas prévu par cet article. Niveau : avancé. Source : Légifrance, loi n° 2016-1321, article 16 : https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000033205068"
+    },
+    {
+      "id": "q-21",
+      "theme": "Protection des données",
+      "question": "Laquelle de ces informations peut être une donnée personnelle au sens du RGPD ?",
+      "choices": [
+        "La couleur d'un mur sans lien avec une personne",
+        "Le nombre total de chaises d'une salle",
+        "Le nom d'un élève associé à son résultat scolaire",
+        "La température extérieure d'une ville sans autre information"
+      ],
+      "answer": 2,
+      "explanation": "Bonne réponse : C. Le nom associé à un résultat scolaire concerne une personne physique identifiable. A, B et D sont des informations qui, dans les situations décrites, ne permettent pas d'identifier une personne physique. Niveau : débutant. Source : CNIL, définition d'une donnée personnelle : https://www.cnil.fr/fr/definition/donnee-personnelle"
+    },
+    {
+      "id": "q-22",
+      "theme": "Protection des données",
+      "question": "Une école prépare un formulaire d'inscription en ligne. Quel principe doit guider le choix des informations demandées ?",
+      "choices": [
+        "Collecter toutes les informations imaginables pour une éventuelle utilisation future",
+        "Ne demander que les données adéquates, pertinentes et nécessaires à la finalité annoncée",
+        "Demander systématiquement les données médicales de chaque famille",
+        "Conserver toutes les informations sans limite de durée"
+      ],
+      "answer": 1,
+      "explanation": "Bonne réponse : B. Le principe de minimisation impose de limiter les données à ce qui est nécessaire pour la finalité du traitement. A entraîne une collecte excessive. C demande des données sensibles sans justification. D ignore le principe de limitation de conservation. Niveau : débutant. Source : CNIL, principe de minimisation : https://www.cnil.fr/fr/definition/minimisation"
+    },
+    {
+      "id": "q-23",
+      "theme": "Protection des données",
+      "question": "Un enseignant veut créer une liste de présence pour une activité scolaire. Quelle pratique respecte le mieux la minimisation des données ?",
+      "choices": [
+        "Demander le nom des élèves et les informations strictement nécessaires au suivi de présence",
+        "Ajouter les mots de passe personnels des élèves",
+        "Demander les opinions politiques des familles",
+        "Collecter les dossiers médicaux complets de tous les participants"
+      ],
+      "answer": 0,
+      "explanation": "Bonne réponse : A. Une liste de présence doit contenir les informations nécessaires à cet objectif, et non des données sans rapport avec lui. B expose des secrets d'authentification. C collecte une donnée sensible sans lien avec la présence. D est excessif pour une simple liste de présence. Niveau : intermédiaire. Source : CNIL, minimisation des données collectées : https://www.cnil.fr/fr/minimiser-les-donnees-collectees"
+    },
+    {
+      "id": "q-24",
+      "theme": "Protection des données",
+      "question": "Pourquoi les données relatives à la santé nécessitent-elles une attention particulière dans le RGPD ?",
+      "choices": [
+        "Parce qu'elles sont toujours publiques",
+        "Parce qu'elles ne concernent jamais une personne identifiable",
+        "Parce qu'elles ne sont pas considérées comme des données personnelles",
+        "Parce qu'elles appartiennent aux catégories particulières de données dont le traitement est en principe interdit sauf exceptions prévues"
+      ],
+      "answer": 3,
+      "explanation": "Bonne réponse : D. Les données de santé font partie des catégories particulières visées par l'article 9 du RGPD. Leur traitement est en principe interdit, sauf si une exception de l'article 9 s'applique et qu'une base juridique de l'article 6 est également nécessaire. A et B sont faux. C nie leur caractère personnel. Niveau : avancé. Source : CNIL, données de santé et RGPD : https://www.cnil.fr/fr/donnees-sante"
+    },
+    {
+      "id": "q-25",
+      "theme": "Protection des données",
+      "question": "Une personne souhaite savoir si un établissement détient des données personnelles la concernant et en obtenir une copie. Quel droit peut-elle exercer ?",
+      "choices": [
+        "Le droit à la portabilité dans tous les cas",
+        "Le droit d'accès",
+        "Le droit d'opposition à toute décision administrative",
+        "Le droit à l'effacement automatique de toutes les archives"
+      ],
+      "answer": 1,
+      "explanation": "Bonne réponse : B. Le droit d'accès permet notamment de demander la confirmation qu'un organisme traite des données personnelles et d'en obtenir une copie, sous les conditions prévues par le RGPD. A est un droit distinct et soumis à des conditions. C ne correspond pas à cette demande. D n'est pas un droit général d'effacement automatique. Niveau : intermédiaire. Source : RGPD, article 15, et CNIL : https://www.cnil.fr/fr/definition/droit-dacces"
+    },
+    {
+      "id": "q-26",
+      "theme": "Protection des données",
+      "question": "Un élève constate qu'une information personnelle enregistrée par un organisme est inexacte. Quel droit peut-il exercer pour demander sa correction ?",
+      "choices": [
+        "Le droit de propriété sur le serveur",
+        "Le droit de supprimer le compte de tous les autres utilisateurs",
+        "Le droit de rectification",
+        "Le droit de modifier librement toutes les données de l'établissement"
+      ],
+      "answer": 2,
+      "explanation": "Bonne réponse : C. Le droit de rectification permet de faire corriger des données inexactes ou incomplètes concernant une personne. A ne correspond pas à un droit RGPD. B concerne les comptes d'autres personnes. D donne un pouvoir général qui n'existe pas. Niveau : débutant. Source : CNIL, droit de rectification : https://www.cnil.fr/fr/definition/droit-de-rectification"
+    },
+    {
+      "id": "q-27",
+      "theme": "Protection des données",
+      "question": "Une organisation envisage de transférer des données personnelles vers un pays situé hors de l'Union européenne. Quelle démarche est appropriée ?",
+      "choices": [
+        "Vérifier le cadre de transfert applicable, notamment une éventuelle décision d'adéquation ou, si nécessaire, des garanties comme les clauses contractuelles types",
+        "Considérer que tout transfert hors UE est automatiquement autorisé",
+        "Supprimer le nom du pays du contrat pour éviter les contrôles",
+        "Se contenter de demander oralement au fournisseur s'il est fiable"
+      ],
+      "answer": 0,
+      "explanation": "Bonne réponse : A. Les transferts hors UE doivent respecter le chapitre V du RGPD. Il faut examiner l'existence d'une décision d'adéquation ou, à défaut, un mécanisme approprié comme les clauses contractuelles types, ainsi que les conditions du transfert et les mesures supplémentaires éventuellement nécessaires. B et C ignorent le cadre juridique. D ne constitue pas une vérification suffisante. Niveau : avancé. Source : CNIL, transferts de données hors UE : https://www.cnil.fr/fr/responsables-de-traitement-comment-identifier-et-traiter-des-transferts-de-donnees-hors-ue"
+    },
+    {
+      "id": "q-28",
+      "theme": "Protection des données",
+      "question": "Quelle combinaison correspond à une authentification multifacteur (MFA) ?",
+      "choices": [
+        "Deux mots de passe différents",
+        "Un identifiant et le nom de l'établissement",
+        "Un mot de passe et une seconde preuve relevant d'une catégorie différente, comme une clé de sécurité",
+        "Deux questions secrètes dont les réponses sont mémorisées"
+      ],
+      "answer": 2,
+      "explanation": "Bonne réponse : C. La MFA mobilise au moins deux facteurs appartenant à au moins deux catégories distinctes : connaissance, possession ou inhérence. A et D utilisent deux éléments de connaissance. B ne constitue pas une seconde preuve d'authentification suffisamment distincte. Niveau : intermédiaire. Source : CNIL, recommandation relative à l'authentification multifacteur : https://www.cnil.fr/fr/recommandation-mfa"
+    },
+    {
+      "id": "q-29",
+      "theme": "Protection des données",
+      "question": "Un établissement découvre qu'un fichier contenant des données personnelles d'élèves a été envoyé par erreur à un destinataire non autorisé. Quelle réaction est la plus appropriée ?",
+      "choices": [
+        "Ignorer l'incident si le fichier a été envoyé par courrier électronique",
+        "Documenter l'incident, évaluer les risques et appliquer la procédure de violation de données, avec notification à la CNIL si le risque le justifie",
+        "Publier immédiatement le fichier pour prévenir les familles",
+        "Effacer toute trace de l'incident pour éviter une responsabilité"
+      ],
+      "answer": 1,
+      "explanation": "Bonne réponse : B. L'organisme doit documenter la violation et évaluer ses conséquences. Si elle présente un risque pour les droits et libertés, la CNIL doit être notifiée dans les meilleurs délais et au plus tard sous 72 heures. Si le risque est élevé, les personnes concernées doivent également être informées, sauf exception prévue. A minimise l'incident. C aggrave l'exposition. D empêche la traçabilité. Niveau : avancé. Source : CNIL, règles à suivre en cas de violation : https://www.cnil.fr/fr/violations-de-donnees-personnelles-les-regles-suivre"
+    },
+    {
+      "id": "q-30",
+      "theme": "Protection des données",
+      "question": "Un établissement scolaire installe des caméras dans ses locaux. Quelle règle la CNIL rappelle-t-elle concernant la conservation des images ?",
+      "choices": [
+        "Les images doivent toujours être conservées pendant cinq ans",
+        "Les images peuvent être conservées sans limite si le disque dur dispose d'espace",
+        "La durée est déterminée uniquement par le fabricant de la caméra",
+        "La durée doit être liée à l'objectif du dispositif ; quelques jours suffisent généralement pour vérifier un incident"
+      ],
+      "answer": 3,
+      "explanation": "Bonne réponse : D. La CNIL indique que la durée de conservation doit être liée à l'objectif poursuivi et que quelques jours suffisent généralement pour effectuer les vérifications nécessaires. A et B imposent des durées injustifiées. C confie la décision au fabricant au lieu du responsable du dispositif. Niveau : intermédiaire. Source : CNIL, dispositifs vidéo dans les établissements scolaires : https://www.cnil.fr/fr/les-dispositifs-video-dans-les-etablissements-scolaires"
+    },
+    {
+      "id": "q-31",
+      "theme": "Sobriété numérique",
+      "question": "Pourquoi prolonger la durée d'utilisation d'un ordinateur peut-il réduire son impact environnemental ?",
+      "choices": [
+        "Parce que l'ordinateur ne consomme plus aucune énergie après un an",
+        "Parce que cela évite automatiquement tous les déchets électroniques",
+        "Parce que cela peut retarder la fabrication et l'achat d'un appareil de remplacement",
+        "Parce que les ordinateurs anciens n'ont aucun impact environnemental"
+      ],
+      "answer": 2,
+      "explanation": "Bonne réponse : C. Prolonger la durée de vie d'un équipement peut éviter ou retarder la fabrication d'un nouvel appareil, qui mobilise des ressources et de l'énergie. A est faux : l'appareil continue à consommer lorsqu'il fonctionne. B exagère l'effet : les déchets ne disparaissent pas automatiquement. D nie les impacts des équipements anciens. Niveau : débutant. Source : ADEME, numérique responsable et durée de vie des équipements : https://agirpourlatransition.ademe.fr/collectivites/conseils/gestion-collectivite/numerique-responsable"
+    },
+    {
+      "id": "q-32",
+      "theme": "Sobriété numérique",
+      "question": "Une organisation souhaite réduire l'impact de ses achats informatiques. Quelle démarche devrait-elle entreprendre en premier ?",
+      "choices": [
+        "Acheter systématiquement un appareil pour chaque salarié",
+        "Évaluer les besoins réels et utiliser au mieux les équipements déjà disponibles",
+        "Renouveler tous les ordinateurs à chaque nouvelle version de logiciel",
+        "Choisir les appareils uniquement selon leur apparence"
+      ],
+      "answer": 1,
+      "explanation": "Bonne réponse : B. L'ADEME recommande de repenser les usages et les achats, d'évaluer les besoins et de limiter les équipements au nécessaire. A et C favorisent le renouvellement sans diagnostic. D ignore les critères de durabilité, de réparabilité et d'adaptation au besoin. Niveau : débutant. Source : ADEME, démarche de numérique responsable : https://agirpourlatransition.ademe.fr/entreprises/conseils/transverse/numerique-responsable"
+    },
+    {
+      "id": "q-33",
+      "theme": "Sobriété numérique",
+      "question": "Une salle informatique laisse ses ordinateurs allumés toute la nuit alors qu'ils ne réalisent aucune tâche. Quel geste simple peut réduire cette consommation inutile ?",
+      "choices": [
+        "Augmenter la luminosité des écrans",
+        "Laisser tous les logiciels ouverts",
+        "Désactiver les mises à jour de sécurité",
+        "Éteindre les ordinateurs lorsqu'ils ne sont pas utilisés et qu'aucune tâche ne nécessite leur fonctionnement"
+      ],
+      "answer": 3,
+      "explanation": "Bonne réponse : D. Éteindre un équipement lorsqu'il n'est pas utilisé et qu'aucune opération ne doit se poursuivre évite une consommation inutile. A peut augmenter la consommation de l'écran. B maintient des activités inutiles. C compromet la sécurité et n'est pas une mesure de sobriété appropriée. Niveau : débutant. Source : ADEME, conseils de numérique responsable : https://agirpourlatransition.ademe.fr/entreprises/conseils/transverse/numerique-responsable"
+    },
+    {
+      "id": "q-34",
+      "theme": "Sobriété numérique",
+      "question": "Quel est l'objectif principal de l'indice de réparabilité affiché sur certains équipements ?",
+      "choices": [
+        "Informer le consommateur sur la facilité de réparation du produit",
+        "Indiquer la vitesse maximale de connexion de l'appareil",
+        "Garantir que l'appareil ne tombera jamais en panne",
+        "Mesurer uniquement la consommation électrique pendant son utilisation"
+      ],
+      "answer": 0,
+      "explanation": "Bonne réponse : A. L'indice de réparabilité informe sur des critères liés à la possibilité de réparer un produit. B concerne les performances réseau. C promet une absence de panne que l'indice ne garantit pas. D concerne la consommation énergétique, qui est un autre indicateur. Niveau : débutant. Source : Ministère de l'Économie, indice de réparabilité : https://www.economie.gouv.fr/indice-reparabilite"
+    },
+    {
+      "id": "q-35",
+      "theme": "Sobriété numérique",
+      "question": "Une classe regarde une vidéo pédagogique en ligne. La très haute définition n'est pas nécessaire pour comprendre le contenu. Quel choix peut contribuer à réduire les données transférées ?",
+      "choices": [
+        "Augmenter systématiquement la résolution au maximum",
+        "Lire simultanément plusieurs copies de la même vidéo",
+        "Choisir une résolution adaptée au besoin pédagogique",
+        "Relancer la vidéo plusieurs fois sans raison"
+      ],
+      "answer": 2,
+      "explanation": "Bonne réponse : C. Adapter la résolution à l'usage évite de transférer davantage de données que nécessaire. A augmente inutilement la qualité demandée. B multiplie les flux. D répète des transferts sans apporter de valeur pédagogique. Niveau : intermédiaire. Source : ADEME, dossier sur le numérique responsable : https://www.ademe.fr/wp-content/uploads/2024/12/DP_Numerique-responsable-190122.pdf"
+    },
+    {
+      "id": "q-36",
+      "theme": "Sobriété numérique",
+      "question": "Dans un établissement, plusieurs imprimantes individuelles sont rarement utilisées. Quelle action correspond à une politique d'impression plus sobre ?",
+      "choices": [
+        "Acheter une imprimante personnelle supplémentaire pour chaque salle",
+        "Imprimer automatiquement chaque document reçu",
+        "Augmenter le nombre de pages imprimées pour éviter les fichiers numériques",
+        "Étudier la mutualisation des imprimantes et n'imprimer que lorsque cela est nécessaire"
+      ],
+      "answer": 3,
+      "explanation": "Bonne réponse : D. Mutualiser les équipements et limiter les impressions inutiles peut réduire les achats de matériel et la consommation de papier et de consommables. A multiplie les appareils. B augmente les impressions sans vérifier leur utilité. C impose une consommation papier inutile. Niveau : intermédiaire. Source : ADEME, conseils pour un usage plus responsable du numérique : https://agirpourlatransition.ademe.fr/collectivites/conseils/gestion-collectivite/numerique-responsable"
+    },
+    {
+      "id": "q-37",
+      "theme": "Sobriété numérique",
+      "question": "Pourquoi faut-il prendre en compte la fabrication d'un appareil lorsqu'on évalue son impact environnemental ?",
+      "choices": [
+        "Parce que la fabrication ne consomme aucune ressource",
+        "Parce que l'impact d'un appareil commence uniquement lorsqu'il est connecté à Internet",
+        "Parce que la fabrication mobilise des matières premières et de l'énergie avant même la première utilisation",
+        "Parce que seuls les emballages ont un impact environnemental"
+      ],
+      "answer": 2,
+      "explanation": "Bonne réponse : C. La fabrication mobilise des matières premières, de l'énergie et des étapes industrielles qui contribuent à l'impact environnemental du produit. A nie ces consommations. B ignore les étapes précédant l'utilisation. D réduit abusivement l'impact au seul emballage. Niveau : débutant. Source : ADEME, démarche de numérique responsable : https://agirpourlatransition.ademe.fr/entreprises/conseils/transverse/numerique-responsable"
+    },
+    {
+      "id": "q-38",
+      "theme": "Sobriété numérique",
+      "question": "Une équipe échange de nombreux courriels avec des pièces jointes volumineuses. Quelle pratique peut limiter les transferts de données inutiles ?",
+      "choices": [
+        "Ajouter systématiquement tous les collègues en copie",
+        "Vérifier les destinataires et privilégier, lorsque c'est pertinent, un lien vers un document plutôt que plusieurs copies volumineuses",
+        "Envoyer plusieurs fois le même fichier à chaque destinataire",
+        "Joindre systématiquement des images en très haute résolution"
+      ],
+      "answer": 1,
+      "explanation": "Bonne réponse : B. Vérifier les destinataires et éviter la multiplication de pièces jointes volumineuses permet de limiter les transferts inutiles. A multiplie les destinataires sans nécessité. C duplique les fichiers. D augmente le volume transmis sans justification. Niveau : intermédiaire. Source : ADEME, dossier de presse sur le numérique responsable : https://www.ademe.fr/wp-content/uploads/2024/12/DP_Numerique-responsable-190122.pdf"
+    },
+    {
+      "id": "q-39",
+      "theme": "Sobriété numérique",
+      "question": "Une organisation veut comparer l'impact d'un smartphone neuf avec celui d'un smartphone reconditionné. Quelle précaution méthodologique est importante ?",
+      "choices": [
+        "Comparer les deux appareils sans préciser leur durée d'utilisation",
+        "Supposer que tous les smartphones reconditionnés ont exactement le même impact",
+        "Ne prendre en compte que le prix d'achat",
+        "Préciser le scénario de comparaison, la durée d'utilisation et les catégories d'impact étudiées"
+      ],
+      "answer": 3,
+      "explanation": "Bonne réponse : D. Les résultats environnementaux dépendent notamment du scénario de comparaison, de la durée d'utilisation et de la catégorie d'impact considérée. A omet une donnée essentielle. B généralise abusivement des résultats qui peuvent varier. C confond prix et impact environnemental. Niveau : avancé. Source : ADEME, étude sur les impacts environnementaux des produits reconditionnés : https://librairie.ademe.fr/economie-circulaire-et-dechets/6119-evaluation-de-l-impact-environnemental-d-un-ensemble-de-produits-reconditionnes.html"
+    },
+    {
+      "id": "q-40",
+      "theme": "Sobriété numérique",
+      "question": "Un établissement veut mettre en place une politique de sobriété numérique. Quelle combinaison d'actions est la plus cohérente ?",
+      "choices": [
+        "Renouveler fréquemment les appareils, multiplier les écrans et imprimer chaque document",
+        "Prolonger la durée de vie des équipements, limiter les achats au besoin et réduire les usages numériques inutiles",
+        "Désactiver les protections de sécurité pour économiser quelques ressources",
+        "Interdire toute réparation et remplacer les appareils dès la première panne"
+      ],
+      "answer": 1,
+      "explanation": "Bonne réponse : B. Une politique cohérente combine la prolongation de la durée de vie, la maîtrise des achats et l'adaptation des usages. A augmente les équipements et les consommations. C sacrifie la sécurité sans constituer une stratégie durable. D empêche la réparation et accélère le renouvellement. Niveau : intermédiaire. Source : ADEME, démarche de numérique responsable : https://agirpourlatransition.ademe.fr/collectivites/conseils/gestion-collectivite/numerique-responsable"
+    },
+    {
+      "id": "q-41",
+      "theme": "Réemploi et réparation",
+      "question": "Un ordinateur encore fonctionnel est donné à une autre école pour être utilisé à nouveau dans le même but, sans être devenu un déchet. Comment cette opération est-elle qualifiée par le Code de l'environnement ?",
+      "choices": [
+        "Le réemploi",
+        "La réutilisation",
+        "Le recyclage",
+        "L'élimination"
+      ],
+      "answer": 0,
+      "explanation": "Bonne réponse : A. Le réemploi concerne un produit qui n'est pas devenu un déchet et qui est utilisé de nouveau pour un usage identique à celui pour lequel il avait été conçu. B concerne un produit devenu déchet. C désigne le retraitement de déchets en matières ou produits. D correspond à une opération de gestion des déchets qui met fin à leur valorisation. Niveau : intermédiaire. Source : Code de l'environnement, article L541-1-1 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042176087"
+    },
+    {
+      "id": "q-42",
+      "theme": "Réemploi et réparation",
+      "question": "Un ordinateur a été abandonné par son propriétaire et pris en charge comme déchet. Après contrôle et réparation, il peut être utilisé à nouveau. Quelle opération décrit cette préparation ?",
+      "choices": [
+        "Le réemploi",
+        "La prévention",
+        "La préparation en vue de la réutilisation",
+        "L'achat d'un produit neuf"
+      ],
+      "answer": 2,
+      "explanation": "Bonne réponse : C. La préparation en vue de la réutilisation concerne un produit devenu déchet qui fait l'objet d'opérations de contrôle, de nettoyage ou de réparation afin de pouvoir être réutilisé sans autre opération de prétraitement. A concerne un produit qui n'est pas devenu déchet. B désigne des mesures prises avant qu'un produit ne devienne déchet. D ne décrit pas une opération de préparation. Niveau : avancé. Source : Code de l'environnement, article L541-1-1 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042176087"
+    },
+    {
+      "id": "q-43",
+      "theme": "Réemploi et réparation",
+      "question": "Quel document peut aider un établissement à décider s'il faut réparer ou remplacer un ordinateur en panne ?",
+      "choices": [
+        "Une liste des sites Internet préférés des utilisateurs",
+        "Un catalogue publicitaire de produits récents",
+        "Un relevé des couleurs de l'écran",
+        "Un diagnostic technique indiquant la panne, le coût et la faisabilité de la réparation"
+      ],
+      "answer": 3,
+      "explanation": "Bonne réponse : D. Un diagnostic permet de connaître la panne, d'évaluer la réparation possible et de comparer les coûts et les besoins avant de décider. A et C ne donnent pas d'informations utiles sur l'état technique. B peut présenter des produits, mais ne remplace pas l'examen de l'appareil existant. Niveau : débutant. Source : ADEME, conseils de numérique responsable : https://agirpourlatransition.ademe.fr/collectivites/conseils/gestion-collectivite/numerique-responsable"
+    },
+    {
+      "id": "q-44",
+      "theme": "Réemploi et réparation",
+      "question": "Un établissement souhaite organiser une collecte d'ordinateurs inutilisés pour les remettre en service. Quelle précaution doit-il prendre avant leur redistribution ?",
+      "choices": [
+        "Vérifier leur état, effacer les données personnelles de manière appropriée et préparer leur remise en service",
+        "Distribuer les appareils sans vérifier leur fonctionnement",
+        "Conserver les comptes et fichiers des anciens utilisateurs",
+        "Remplacer systématiquement tous les composants, même fonctionnels"
+      ],
+      "answer": 0,
+      "explanation": "Bonne réponse : A. Avant une remise en service, il faut vérifier l'état technique et effacer les données présentes sur les supports afin de ne pas exposer les informations des anciens utilisateurs. La CNIL recommande d'effacer ses données avant de céder, vendre, échanger ou jeter un équipement. B risque de transmettre des appareils inutilisables. C expose des données personnelles. D entraîne des remplacements inutiles sans diagnostic. Niveau : intermédiaire. Source : CNIL, effacer ses données avant de s'en séparer : https://www.cnil.fr/fr/effacer-ses-donnees-dun-ordinateur-dun-telephone-ou-dune-tablette-avant-de-sen-separer"
+    },
+    {
+      "id": "q-45",
+      "theme": "Réemploi et réparation",
+      "question": "Quel est l'objectif principal du bonus réparation français pour les équipements électriques et électroniques concernés ?",
+      "choices": [
+        "Financer automatiquement l'achat d'un appareil neuf",
+        "Réduire le coût de certaines réparations réalisées auprès de réparateurs labellisés",
+        "Garantir gratuitement toutes les réparations, quel que soit le produit",
+        "Obliger les consommateurs à remplacer leurs équipements"
+      ],
+      "answer": 1,
+      "explanation": "Bonne réponse : B. Le bonus réparation permet une réduction directe sur la facture pour certaines réparations d'ordinateurs portables et de smartphones, effectuées auprès de réparateurs labellisés QualiRépar, selon les conditions applicables à chaque produit. A et D vont à l'encontre de l'objectif de réparation. C est faux : le dispositif ne couvre pas automatiquement toutes les réparations ni tous les produits. Niveau : débutant. Source : Économie.gouv.fr, bonus réparation comment ça marche : https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/bonus-reparation-comment-ca-marche"
+    },
+    {
+      "id": "q-46",
+      "theme": "Réemploi et réparation",
+      "question": "Un technicien doit remplacer une batterie interne d'ordinateur portable. Quelle attitude est la plus sûre ?",
+      "choices": [
+        "Ouvrir la batterie et tenter de réparer ses cellules sans formation",
+        "Percer la batterie pour vérifier son contenu",
+        "Suivre la documentation adaptée, couper les alimentations et confier l'intervention à une personne compétente",
+        "Chauffer directement la batterie pour faciliter son retrait"
+      ],
+      "answer": 2,
+      "explanation": "Bonne réponse : C. Une batterie lithium-ion peut présenter des risques électriques, d'incendie ou d'explosion lorsqu'elle est endommagée ou mal manipulée. Il ne faut pas tenter de l'ouvrir ou de la retirer sans compétences adaptées. Les opérations électriques doivent être confiées à une personne formée et habilitée selon les caractéristiques de l'équipement. A, B et D présentent des risques de court-circuit, d'incendie ou de blessure. Niveau : intermédiaire. Source : INRS, Utilisation de batteries au lithium — FAQ : https://www.inrs.fr/metiers/Energie/utilisation-batteries-lithium/utilisation-batteries-lithium-FAQ.html"
+    },
+    {
+      "id": "q-47",
+      "theme": "Réemploi et réparation",
+      "question": "Une école reçoit dix ordinateurs donnés par une entreprise. Quelle démarche permet de favoriser leur utilisation réelle plutôt que de les laisser inutilisés ?",
+      "choices": [
+        "Évaluer les besoins pédagogiques, vérifier la compatibilité des appareils et prévoir leur maintenance",
+        "Les stocker sans inventaire ni projet d'utilisation",
+        "Les attribuer uniquement selon l'ordre d'arrivée des élèves",
+        "Installer tous les logiciels disponibles sans vérifier leur utilité"
+      ],
+      "answer": 0,
+      "explanation": "Bonne réponse : A. Le réemploi est pertinent si les équipements répondent à un besoin réel et peuvent être maintenus. B ne garantit aucun usage. C ne tient pas compte des besoins pédagogiques. D peut entraîner des installations inutiles et des difficultés de maintenance. Niveau : intermédiaire. Source : ADEME, numérique responsable : https://agirpourlatransition.ademe.fr/collectivites/conseils/gestion-collectivite/numerique-responsable"
+    },
+    {
+      "id": "q-48",
+      "theme": "Réemploi et réparation",
+      "question": "Un ordinateur ne peut plus être réparé et doit être orienté vers une filière de traitement. Quelle démarche est appropriée ?",
+      "choices": [
+        "Le jeter avec les déchets ménagers ordinaires",
+        "Le laisser dans un espace public",
+        "Le démonter sans précaution et abandonner les composants",
+        "Le confier à une filière adaptée de collecte et de traitement des déchets d'équipements électriques et électroniques"
+      ],
+      "answer": 3,
+      "explanation": "Bonne réponse : D. Les équipements électriques et électroniques doivent être orientés vers une filière adaptée afin de permettre leur traitement et, lorsque cela est possible, la valorisation de leurs composants. A, B et C ne garantissent ni une collecte adaptée ni un traitement approprié. Niveau : débutant. Source : Ministère de la Transition écologique, loi anti-gaspillage et économie circulaire : https://www.ecologie.gouv.fr/loi-anti-gaspillage-economie-circulaire"
+    },
+    {
+      "id": "q-49",
+      "theme": "Réemploi et réparation",
+      "question": "Pourquoi faut-il vérifier la suppression des données avant de céder un ancien ordinateur à une autre personne ?",
+      "choices": [
+        "Pour accélérer automatiquement la connexion Internet",
+        "Pour empêcher le nouveau propriétaire d'installer un système d'exploitation",
+        "Pour éviter que des informations personnelles ou confidentielles de l'ancien utilisateur soient accessibles",
+        "Pour augmenter la capacité physique du disque"
+      ],
+      "answer": 2,
+      "explanation": "Bonne réponse : C. Un ancien ordinateur peut contenir des photos, vidéos, documents, mots de passe, copies de pièces d'identité, avis d'imposition et autres données personnelles. Il faut appliquer une procédure adaptée d'effacement avant sa cession pour éviter que ces informations restent accessibles au nouveau destinataire. A et D ne sont pas les objectifs de cette opération. B empêcherait inutilement le réemploi. Niveau : intermédiaire. Source : CNIL, effacer ses données avant de s'en séparer : https://www.cnil.fr/fr/effacer-ses-donnees-dun-ordinateur-dun-telephone-ou-dune-tablette-avant-de-sen-separer"
+    },
+    {
+      "id": "q-50",
+      "theme": "Réemploi et réparation",
+      "question": "Quelle différence essentielle existe entre le réemploi et la réutilisation dans le Code de l'environnement français ?",
+      "choices": [
+        "Le réemploi concerne uniquement les appareils informatiques et la réutilisation uniquement les téléphones",
+        "Le réemploi porte sur un produit qui n'est pas devenu un déchet ; la réutilisation concerne un produit devenu déchet",
+        "Le réemploi signifie recycler les matières et la réutilisation signifie les incinérer",
+        "Les deux termes désignent exactement la même opération dans la définition légale"
+      ],
+      "answer": 1,
+      "explanation": "Bonne réponse : B. La distinction légale dépend du statut du produit : le réemploi concerne un produit qui n'est pas un déchet, tandis que la réutilisation concerne un produit devenu déchet. A invente une distinction par type d'appareil. C confond ces notions avec d'autres opérations de traitement. D efface une distinction explicitement définie par la loi. Niveau : avancé. Source : Code de l'environnement, article L541-1-1 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042176087"
+    },
+    {
+      "id": "q-51",
+      "theme": "Gouvernance scolaire",
+      "question": "Pourquoi un projet numérique scolaire doit-il associer plusieurs acteurs plutôt que reposer uniquement sur le choix d'un fournisseur ?",
+      "choices": [
+        "Parce qu'il implique des besoins pédagogiques, techniques, organisationnels et financiers qui concernent plusieurs acteurs",
+        "Parce que les fournisseurs doivent prendre toutes les décisions pédagogiques",
+        "Parce que les enseignants ne doivent pas participer aux choix",
+        "Parce que les familles doivent administrer les serveurs de l'établissement"
+      ],
+      "answer": 0,
+      "explanation": "Bonne réponse : A. Un projet numérique scolaire doit prendre en compte les usages pédagogiques, les équipements, les services, la sécurité et les responsabilités des différents acteurs. B confie à tort les décisions pédagogiques au fournisseur. C exclut les équipes éducatives. D attribue aux familles une responsabilité technique qui ne leur revient pas automatiquement. Niveau : intermédiaire. Source : Ministère de l'Éducation nationale, gouvernance et réseaux : https://www.education.gouv.fr/gouvernance-et-reseaux-450397"
+    },
+    {
+      "id": "q-52",
+      "theme": "Gouvernance scolaire",
+      "question": "Dans le cadre français du numérique pour l'éducation, comment se répartissent globalement les responsabilités entre l'État et les collectivités territoriales ?",
+      "choices": [
+        "Toutes les responsabilités relèvent exclusivement des enseignants",
+        "Les responsabilités sont partagées selon les compétences prévues par les textes, notamment pour les équipements, les infrastructures et les ressources pédagogiques",
+        "Les collectivités décident seules de tous les contenus pédagogiques nationaux",
+        "L'État n'intervient jamais dans les services numériques éducatifs"
+      ],
+      "answer": 1,
+      "explanation": "Bonne réponse : B. Le numérique éducatif est une compétence partagée entre l'État et les collectivités territoriales. La répartition précise dépend des domaines et des textes applicables. A, C et D attribuent toutes les responsabilités à un seul acteur ou nient le rôle de l'État. Niveau : avancé. Source : Ministère de l'Éducation nationale, référentiels et gouvernance du numérique éducatif : https://www.education.gouv.fr/les-referentiels-450069"
+    },
+    {
+      "id": "q-53",
+      "theme": "Gouvernance scolaire",
+      "question": "Quel est le rôle principal d'un référent pour les ressources et usages pédagogiques numériques dans un établissement du second degré ?",
+      "choices": [
+        "Décider seul du budget de la collectivité",
+        "Remplacer le chef d'établissement dans toutes ses fonctions",
+        "Accompagner les enseignants et conseiller la direction sur les usages pédagogiques du numérique",
+        "Vendre des équipements informatiques aux élèves"
+      ],
+      "answer": 2,
+      "explanation": "Bonne réponse : C. Le référent accompagne les enseignants, conseille les personnels de direction et contribue à la veille sur les ressources numériques. A et B lui attribuent des pouvoirs qui ne correspondent pas à sa mission. D n'est pas une fonction pédagogique de ce rôle. Niveau : intermédiaire. Source : Ministère de l'Éducation nationale, mission RRUPN : https://www.education.gouv.fr/referente-pour-les-ressources-et-usages-pedagogiques-numeriques-rrupn-416448"
+    },
+    {
+      "id": "q-54",
+      "theme": "Gouvernance scolaire",
+      "question": "Que signifie le sigle RACI utilisé dans certains documents de répartition des responsabilités ?",
+      "choices": [
+        "Réseau, Accès, Connexion, Internet",
+        "Ressources, Applications, Contrats, Informatique",
+        "Responsable, Administrateur, Contrôleur, Intervenant",
+        "Réalisateur, Autorité, Consulté, Informé"
+      ],
+      "answer": 3,
+      "explanation": "Bonne réponse : D. Dans un tableau RACI, les rôles sont Réalisateur, Autorité, Consulté et Informé. A, B et C inventent d'autres développements du sigle. Le tableau aide à clarifier qui réalise une action, qui décide, qui est consulté et qui doit être informé. Niveau : intermédiaire. Source : Ministère de l'Éducation nationale, répartition des compétences État-collectivités : https://www.education.gouv.fr/les-referentiels-450069"
+    },
+    {
+      "id": "q-55",
+      "theme": "Gouvernance scolaire",
+      "question": "Avant de renouveler le parc informatique d'une école, quelle démarche de gouvernance est la plus pertinente ?",
+      "choices": [
+        "Commander immédiatement les appareils les plus récents",
+        "Consulter les équipes concernées, analyser les usages et les besoins, puis planifier les choix avec les acteurs compétents",
+        "Laisser chaque utilisateur acheter son propre matériel sans coordination",
+        "Choisir le matériel uniquement en fonction de sa couleur"
+      ],
+      "answer": 1,
+      "explanation": "Bonne réponse : B. Une décision concertée permet d'identifier les besoins pédagogiques, les contraintes techniques, la maintenance et les responsabilités des acteurs. A et D ne reposent pas sur une analyse des besoins. C risque de créer un parc hétérogène difficile à gérer. Niveau : intermédiaire. Source : Ministère de l'Éducation nationale, gouvernance du numérique pour l'éducation : https://www.education.gouv.fr/gouvernance-et-reseaux-450397"
+    },
+    {
+      "id": "q-56",
+      "theme": "Gouvernance scolaire",
+      "question": "Quel acteur public est notamment chargé de l'acquisition et de la maintenance de nombreux équipements informatiques des écoles et établissements, selon la répartition française des compétences ?",
+      "choices": [
+        "Les collectivités territoriales compétentes, selon le niveau d'enseignement et les textes applicables",
+        "Chaque élève individuellement",
+        "Les éditeurs de logiciels, dans tous les cas",
+        "Les parents d'élèves, à titre obligatoire"
+      ],
+      "answer": 0,
+      "explanation": "Bonne réponse : A. Les collectivités territoriales ont des responsabilités importantes concernant l'acquisition et la maintenance des équipements et infrastructures, avec une répartition qui dépend du niveau d'enseignement et des textes applicables. B, C et D ne correspondent pas à cette répartition générale. Niveau : avancé. Source : Ministère de l'Éducation nationale, référentiels et répartition des compétences : https://www.education.gouv.fr/les-referentiels-450069"
+    },
+    {
+      "id": "q-57",
+      "theme": "Gouvernance scolaire",
+      "question": "Quel est l'intérêt d'un comité réunissant le ministère et les collectivités autour du numérique éducatif ?",
+      "choices": [
+        "Remplacer tous les conseils d'administration des établissements",
+        "Imposer un fournisseur unique à toutes les écoles",
+        "Supprimer les échanges entre les académies et les collectivités",
+        "Organiser le dialogue et contribuer à une stratégie cohérente entre les acteurs"
+      ],
+      "answer": 3,
+      "explanation": "Bonne réponse : D. Le comité des partenaires permet notamment de structurer les échanges entre l'État et les collectivités et de contribuer à une stratégie partagée du numérique éducatif. A, B et C décrivent des objectifs qui ne correspondent pas à cette instance. Niveau : intermédiaire. Source : Ministère de l'Éducation nationale, gouvernance et réseaux : https://www.education.gouv.fr/gouvernance-et-reseaux-450397"
+    },
+    {
+      "id": "q-58",
+      "theme": "Gouvernance scolaire",
+      "question": "Pourquoi un établissement doit-il prévoir un suivi régulier de son projet numérique après l'installation des équipements ?",
+      "choices": [
+        "Pour éviter toute évaluation des usages",
+        "Pour empêcher les utilisateurs de signaler les difficultés",
+        "Pour vérifier l'adéquation aux besoins, la maintenance, la sécurité et l'évolution des usages",
+        "Pour renouveler automatiquement tout le matériel chaque année"
+      ],
+      "answer": 2,
+      "explanation": "Bonne réponse : C. Un projet numérique doit être suivi afin de vérifier son utilité, sa maintenance, sa sécurité et son adéquation aux besoins qui évoluent. A et B empêchent l'amélioration du projet. D impose un renouvellement systématique sans diagnostic. Niveau : intermédiaire. Source : Ministère de l'Éducation nationale, doctrine technique du numérique pour l'éducation : https://www.education.gouv.fr/les-referentiels-450069"
+    },
+    {
+      "id": "q-59",
+      "theme": "Gouvernance scolaire",
+      "question": "Quel rôle joue le délégué à la protection des données (DPD ou DPO) dans un établissement ou une organisation éducative ?",
+      "choices": [
+        "Choisir les notes attribuées aux élèves",
+        "Conseiller et accompagner l'organisation dans le respect des règles de protection des données personnelles",
+        "Remplacer le responsable de tous les services informatiques",
+        "Autoriser automatiquement toute collecte de données"
+      ],
+      "answer": 1,
+      "explanation": "Bonne réponse : B. Le DPD conseille et accompagne l'organisme dans le respect du cadre de protection des données et exerce les missions prévues par le RGPD. A n'a aucun rapport avec sa mission. C confond protection des données et administration informatique. D est faux : le DPD ne rend pas automatiquement licite tout traitement. Niveau : intermédiaire. Source : Ministère de l'Éducation nationale, délégués à la protection des données : https://eduscol.education.gouv.fr/4935/delegues-la-protection-des-donnees-dpd"
+    },
+    {
+      "id": "q-60",
+      "theme": "Gouvernance scolaire",
+      "question": "Une école souhaite utiliser une nouvelle plateforme numérique qui collecte des informations sur les élèves. Quelle démarche est la plus appropriée avant son déploiement ?",
+      "choices": [
+        "Créer immédiatement des comptes pour tous les élèves sans examen",
+        "Laisser le fournisseur décider seul des usages pédagogiques",
+        "Collecter le maximum de données pour anticiper les besoins futurs",
+        "Examiner les besoins, les données collectées, les responsabilités et les garanties de protection avant de choisir la solution"
+      ],
+      "answer": 3,
+      "explanation": "Bonne réponse : D. Le choix d'un service éducatif doit tenir compte de son utilité, des données personnelles traitées, des responsabilités et des garanties de sécurité et de conformité. A et C favorisent une collecte non maîtrisée. B délègue à tort toutes les décisions au fournisseur. Niveau : avancé. Source : Ministère de l'Éducation nationale et CNIL, coopération pour la protection des données des élèves : https://www.education.gouv.fr/le-ministere-de-l-education-nationale-et-la-cnil-renouvellent-leur-partenariat-pour-renforcer-l-468090"
+    },
+    {
+      "id": "q-61",
+      "theme": "Sécurité numérique",
+      "question": "Un enseignant reçoit un courriel inattendu qui lui demande de confirmer son mot de passe en cliquant sur un lien. Quelle réaction est la plus prudente ?",
+      "choices": [
+        "Ne pas cliquer, vérifier le message par un canal officiel et signaler le message suspect",
+        "Répondre immédiatement avec son mot de passe",
+        "Transférer le message à tous les élèves",
+        "Télécharger la pièce jointe pour vérifier son contenu"
+      ],
+      "answer": 0,
+      "explanation": "Bonne réponse : A. Un message qui cherche à obtenir des identifiants par un lien peut être une tentative d'hameçonnage. Il faut vérifier l'adresse et le contexte, éviter le lien et utiliser un canal officiel pour contacter l'organisme. B divulgue un secret. C propage le risque. D peut entraîner l'ouverture d'un fichier malveillant. Niveau : débutant. Source : Cybermalveillance.gouv.fr, reconnaître un courriel d'hameçonnage : https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/comment-reconnaitre-un-mail-de-phishing-ou-dhameconnage"
+    },
+    {
+      "id": "q-62",
+      "theme": "Sécurité numérique",
+      "question": "Quelle pratique améliore la sécurité lorsqu'un utilisateur possède plusieurs comptes en ligne ?",
+      "choices": [
+        "Utiliser le même mot de passe partout pour ne pas l'oublier",
+        "Partager son mot de passe avec toute l'équipe",
+        "Utiliser des mots de passe différents et suffisamment robustes, avec un gestionnaire adapté si nécessaire",
+        "Écrire ses mots de passe sur un tableau visible dans la salle"
+      ],
+      "answer": 2,
+      "explanation": "Bonne réponse : C. Des mots de passe différents limitent les conséquences de la compromission d'un compte. Un gestionnaire de mots de passe peut aider à les conserver de manière sécurisée. A permet à un incident sur un service de compromettre d'autres comptes. B et D exposent directement les secrets. Niveau : débutant. Source : CNIL, sécurité des mots de passe : https://www.cnil.fr/fr/mots-de-passe"
+    },
+    {
+      "id": "q-63",
+      "theme": "Sécurité numérique",
+      "question": "Pourquoi faut-il installer régulièrement les mises à jour de sécurité proposées pour un système d'exploitation ?",
+      "choices": [
+        "Pour modifier automatiquement les notes des utilisateurs",
+        "Pour supprimer tous les fichiers personnels",
+        "Pour garantir que l'ordinateur ne rencontrera plus jamais de panne",
+        "Pour corriger notamment des vulnérabilités pouvant être exploitées par des attaquants"
+      ],
+      "answer": 3,
+      "explanation": "Bonne réponse : D. Les mises à jour corrigent notamment des failles de sécurité et contribuent à réduire les risques d'exploitation. A et B ne décrivent pas leur objectif. C est une promesse impossible : les mises à jour ne garantissent pas l'absence de toute panne ou attaque. Niveau : débutant. Source : ANSSI, Guide d'hygiène informatique : https://cyber.gouv.fr/sites/default/files/2017/01/guide_hygiene_informatique_anssi.pdf"
+    },
+    {
+      "id": "q-64",
+      "theme": "Sécurité numérique",
+      "question": "Un établissement conserve des fichiers importants sur son serveur. Quelle pratique renforce sa capacité à récupérer les données après un incident ?",
+      "choices": [
+        "Effectuer des sauvegardes régulières et vérifier périodiquement qu'elles peuvent être restaurées",
+        "Conserver une seule copie sur le même ordinateur",
+        "Désactiver toutes les sauvegardes pour économiser de l'espace",
+        "Renommer les fichiers sans créer de copie"
+      ],
+      "answer": 0,
+      "explanation": "Bonne réponse : A. Des sauvegardes régulières, protégées et dont la restauration est testée permettent de mieux faire face à une panne, une suppression accidentelle ou une attaque. B laisse une copie exposée au même incident. C supprime une protection importante. D ne crée aucune sauvegarde. Niveau : intermédiaire. Source : ANSSI, Guide d'hygiène informatique : https://cyber.gouv.fr/sites/default/files/2017/01/guide_hygiene_informatique_anssi.pdf"
+    },
+    {
+      "id": "q-65",
+      "theme": "Sécurité numérique",
+      "question": "Un élève utilise un ordinateur partagé dans la salle informatique. Que doit-il faire avant de quitter sa session ?",
+      "choices": [
+        "Laisser sa session ouverte pour le prochain élève",
+        "Se déconnecter de son compte et fermer les applications contenant des informations personnelles",
+        "Enregistrer son mot de passe dans le navigateur partagé",
+        "Communiquer son code personnel à son voisin"
+      ],
+      "answer": 1,
+      "explanation": "Bonne réponse : B. La déconnexion empêche un autre utilisateur d'accéder facilement aux informations du compte précédent. A laisse une session accessible. C peut exposer les identifiants. D partage un secret d'authentification. Niveau : débutant. Source : ANSSI, Guide d'hygiène informatique : https://cyber.gouv.fr/sites/default/files/2017/01/guide_hygiene_informatique_anssi.pdf"
+    },
+    {
+      "id": "q-66",
+      "theme": "Sécurité numérique",
+      "question": "Un message prétend provenir du service informatique et demande de communiquer un code reçu par SMS pour éviter la fermeture du compte. Que faut-il faire ?",
+      "choices": [
+        "Envoyer le code pour prouver son identité",
+        "Publier le code dans le groupe de classe",
+        "Ne pas communiquer le code et vérifier la demande auprès du service informatique par un canal connu",
+        "Répondre avec son identifiant et son mot de passe"
+      ],
+      "answer": 2,
+      "explanation": "Bonne réponse : C. Un code de validation est une preuve d'authentification temporaire et ne doit pas être communiqué à une personne qui le réclame par message. A et D peuvent permettre à un attaquant de prendre le contrôle du compte. B expose également le code. Niveau : intermédiaire. Source : Cybermalveillance.gouv.fr, hameçonnage : https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/comment-reconnaitre-un-mail-de-phishing-ou-dhameconnage"
+    },
+    {
+      "id": "q-67",
+      "theme": "Sécurité numérique",
+      "question": "Quel est l'intérêt d'utiliser une authentification multifacteur lorsqu'un service la propose ?",
+      "choices": [
+        "Ajouter une preuve supplémentaire d'identité, issue d'une catégorie différente du mot de passe",
+        "Remplacer toutes les mises à jour de sécurité",
+        "Rendre inutile la vigilance face aux courriels suspects",
+        "Permettre à plusieurs personnes d'utiliser le même compte"
+      ],
+      "answer": 0,
+      "explanation": "Bonne réponse : A. L'authentification multifacteur combine plusieurs facteurs de catégories différentes, par exemple un élément connu et un élément possédé. B et C sont faux : la MFA ne remplace ni les mises à jour ni la vigilance. D ne constitue pas son objectif. Niveau : intermédiaire. Source : CNIL, authentification multifacteur : https://www.cnil.fr/fr/recommandation-mfa"
+    },
+    {
+      "id": "q-68",
+      "theme": "Sécurité numérique",
+      "question": "Un élève trouve une clé USB inconnue dans la cour de l'établissement. Quelle conduite est la plus sûre ?",
+      "choices": [
+        "La brancher sur l'ordinateur de la salle pour découvrir son propriétaire",
+        "La prêter à plusieurs élèves pour qu'ils l'examinent",
+        "Copier tous ses fichiers sur le serveur de l'école",
+        "Ne pas la brancher et la remettre à une personne responsable de l'établissement"
+      ],
+      "answer": 3,
+      "explanation": "Bonne réponse : D. Un support inconnu peut contenir des fichiers malveillants ou présenter un risque pour le système. Il ne faut pas le connecter à un ordinateur sans procédure adaptée. A, B et C multiplient les possibilités d'infection ou d'exposition. Niveau : débutant. Source : ANSSI, Guide d'hygiène informatique : https://cyber.gouv.fr/sites/default/files/2017/01/guide_hygiene_informatique_anssi.pdf"
+    },
+    {
+      "id": "q-69",
+      "theme": "Sécurité numérique",
+      "question": "Un ordinateur de l'établissement affiche un message indiquant que les fichiers sont chiffrés et réclame de l'argent pour les récupérer. Quelle menace cela évoque-t-il ?",
+      "choices": [
+        "Une mise à jour ordinaire du système",
+        "Une opération normale de sauvegarde",
+        "Un rançongiciel, qui bloque ou chiffre des données pour réclamer une rançon",
+        "Une simple modification de l'arrière-plan"
+      ],
+      "answer": 2,
+      "explanation": "Bonne réponse : C. Un rançongiciel est un logiciel malveillant qui peut chiffrer ou rendre inaccessibles des données afin d'exiger une rançon. A et B sont des opérations légitimes qui ne réclament pas de paiement pour restituer les fichiers. D ne correspond pas au comportement décrit. Niveau : intermédiaire. Source : ANSSI, Guide d'hygiène informatique et risques de rançongiciel : https://cyber.gouv.fr/sites/default/files/2017/01/guide_hygiene_informatique_anssi.pdf"
+    },
+    {
+      "id": "q-70",
+      "theme": "Sécurité numérique",
+      "question": "Un enseignant pense avoir ouvert une pièce jointe malveillante sur son ordinateur professionnel. Quelle réaction est la plus appropriée ?",
+      "choices": [
+        "Continuer à utiliser l'ordinateur comme si rien ne s'était passé",
+        "Alerter rapidement le service informatique ou le responsable prévu par la procédure de l'établissement",
+        "Envoyer la pièce jointe à tous ses collègues pour leur demander de l'ouvrir",
+        "Supprimer les traces de l'incident sans prévenir personne"
+      ],
+      "answer": 1,
+      "explanation": "Bonne réponse : B. Il faut signaler rapidement l'incident afin que les personnes compétentes puissent appliquer les mesures de réponse adaptées. A peut aggraver l'incident. C propage potentiellement le fichier malveillant. D empêche l'analyse et la prise en charge. Niveau : intermédiaire. Source : ANSSI, Guide d'hygiène informatique : https://cyber.gouv.fr/sites/default/files/2017/01/guide_hygiene_informatique_anssi.pdf"
+    },
+    {
+      "id": "q-71",
+      "theme": "Éthique et accessibilité",
+      "question": "Une page web présente un graphique important sans aucune description textuelle. Quel utilisateur risque particulièrement de ne pas accéder à l'information ?",
+      "choices": [
+        "Une personne utilisant un lecteur d'écran si aucune alternative accessible n'est fournie",
+        "Une personne qui possède un clavier récent",
+        "Une personne qui utilise une souris avec molette",
+        "Une personne qui dispose d'un écran de grande taille"
+      ],
+      "answer": 0,
+      "explanation": "Bonne réponse : A. Une alternative textuelle permet aux technologies d'assistance, notamment aux lecteurs d'écran, de restituer l'information portée par une image. B, C et D ne sont pas les situations principalement visées par l'absence de description textuelle. Niveau : débutant. Source : RGAA, critères relatifs aux alternatives textuelles : https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/"
+    },
+    {
+      "id": "q-72",
+      "theme": "Éthique et accessibilité",
+      "question": "Un élève ne peut pas utiliser une souris en raison d'une limitation motrice. Quelle amélioration rend une application plus accessible ?",
+      "choices": [
+        "Supprimer tous les boutons de navigation",
+        "Permettre d'utiliser toutes les fonctionnalités avec le clavier",
+        "Imposer des gestes complexes à la souris",
+        "Réduire la taille des zones cliquables"
+      ],
+      "answer": 1,
+      "explanation": "Bonne réponse : B. Une interface utilisable au clavier permet aux personnes qui ne peuvent pas utiliser une souris de naviguer et d'actionner les fonctionnalités. A supprime des moyens de navigation. C impose une interaction inaccessible à certains utilisateurs. D rend les commandes plus difficiles à atteindre. Niveau : débutant. Source : RGAA, notion d'accessibilité numérique et utilisation au clavier : https://accessibilite.numerique.gouv.fr/obligations/notions-accessibilite-numerique/"
+    },
+    {
+      "id": "q-73",
+      "theme": "Éthique et accessibilité",
+      "question": "Une vidéo pédagogique contient des dialogues mais aucun sous-titre. Quelle amélioration aide notamment les personnes sourdes ou malentendantes ?",
+      "choices": [
+        "Augmenter uniquement la taille de la vidéo",
+        "Ajouter une musique de fond plus forte",
+        "Fournir des sous-titres synchronisés qui restituent les paroles et les informations sonores pertinentes",
+        "Réduire la luminosité de l'écran"
+      ],
+      "answer": 2,
+      "explanation": "Bonne réponse : C. Les sous-titres donnent accès aux informations orales et aux sons pertinents pour les personnes qui ne peuvent pas entendre la bande sonore. A et D modifient l'affichage sans restituer les paroles. B peut rendre la compréhension encore plus difficile. Niveau : débutant. Source : RGAA, accessibilité des contenus multimédias : https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/"
+    },
+    {
+      "id": "q-74",
+      "theme": "Éthique et accessibilité",
+      "question": "Pourquoi ne faut-il pas transmettre une information uniquement par la couleur, par exemple en indiquant les erreurs d'un formulaire seulement en rouge ?",
+      "choices": [
+        "Parce que les couleurs sont interdites dans les interfaces accessibles",
+        "Parce que toutes les personnes utilisent des écrans en noir et blanc",
+        "Parce que les couleurs ralentissent toujours le chargement des pages",
+        "Parce que certaines personnes peuvent ne pas distinguer les couleurs ; il faut aussi fournir un texte ou un autre indice"
+      ],
+      "answer": 3,
+      "explanation": "Bonne réponse : D. Une information ne doit pas dépendre uniquement de la perception d'une couleur. Un message textuel, une icône accompagnée d'un libellé ou un autre indice permet de mieux identifier l'erreur. A, B et C sont des affirmations générales incorrectes. Niveau : intermédiaire. Source : RGAA, critères relatifs à l'utilisation de la couleur : https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/"
+    },
+    {
+      "id": "q-75",
+      "theme": "Éthique et accessibilité",
+      "question": "Une école veut publier sur son site une photographie identifiable d'un élève mineur. Quelle précaution est nécessaire selon les indications de la CNIL concernant le droit à l'image à l'école ?",
+      "choices": [
+        "Publier la photo dès lors que le site est gratuit",
+        "Obtenir le consentement écrit des représentants légaux pour cette utilisation",
+        "Demander uniquement l'avis du fournisseur d'hébergement",
+        "Masquer le nom de l'école et publier la photo sans autre vérification"
+      ],
+      "answer": 1,
+      "explanation": "Bonne réponse : B. La CNIL indique que l'établissement doit obtenir le consentement écrit des parents ou représentants légaux pour utiliser les photographies des élèves mineurs dans ses supports de communication. A, C et D ne remplacent pas cette précaution. Niveau : intermédiaire. Source : CNIL, utilisation des photos des élèves : https://www.cnil.fr/fr/cnil-direct/question/utilisation-des-photos-des-eleves-faut-il-laccord-des-parents"
+    },
+    {
+      "id": "q-76",
+      "theme": "Éthique et accessibilité",
+      "question": "Une plateforme scolaire utilise des recommandations automatiques pour proposer des exercices aux élèves. Quelle pratique relève d'une approche éthique ?",
+      "choices": [
+        "Informer les utilisateurs de l'usage de ces recommandations et prévoir un suivi humain adapté",
+        "Laisser l'algorithme prendre toutes les décisions sans possibilité de questionnement",
+        "Cacher systématiquement le fonctionnement du service aux responsables",
+        "Utiliser les données des élèves pour n'importe quel objectif sans explication"
+      ],
+      "answer": 0,
+      "explanation": "Bonne réponse : A. Le cadre d'usage de l'IA en éducation publié par le ministère en juin 2025 recommande la transparence sur l'utilisation de l'IA dans une prise de décision et l'exercice de l'esprit critique face aux résultats produits. Dans un contexte éducatif, les outils d'IA doivent soutenir les pratiques professionnelles sans remplacer le jugement et l'accompagnement humains. B et C empêchent la transparence et la vérification. D ignore les règles de protection des données personnelles. Niveau : avancé. Source : Ministère de l'Éducation nationale, Cadre d'usage de l'IA en éducation, juin 2025 : https://www.education.gouv.fr/cadre-d-usage-de-l-ia-en-education-450647"
+    },
+    {
+      "id": "q-77",
+      "theme": "Éthique et accessibilité",
+      "question": "Un site propose un texte gris très clair sur un fond blanc. Quelle difficulté cela peut-il créer ?",
+      "choices": [
+        "Une augmentation automatique de la taille des caractères",
+        "Une meilleure compatibilité avec tous les lecteurs d'écran",
+        "Une amélioration systématique de la navigation au clavier",
+        "Un contraste insuffisant qui rend le texte difficile à percevoir pour certains utilisateurs"
+      ],
+      "answer": 3,
+      "explanation": "Bonne réponse : D. Un contraste insuffisant peut rendre la lecture difficile, notamment pour des personnes ayant une déficience visuelle. A et C ne découlent pas de ce choix de couleurs. B est faux : le contraste visuel ne garantit pas la compatibilité avec les lecteurs d'écran. Niveau : débutant. Source : RGAA, définition du contraste : https://accessibilite.numerique.gouv.fr/methode/glossaire/"
+    },
+    {
+      "id": "q-78",
+      "theme": "Éthique et accessibilité",
+      "question": "Un formulaire scolaire affiche le message « Erreur » sans préciser quel champ doit être corrigé. Quelle amélioration est la plus utile ?",
+      "choices": [
+        "Supprimer tous les messages d'erreur",
+        "Afficher uniquement une animation",
+        "Indiquer clairement le champ concerné et expliquer comment corriger l'erreur",
+        "Effacer les données saisies sans avertissement"
+      ],
+      "answer": 2,
+      "explanation": "Bonne réponse : C. Une interface compréhensible doit aider l'utilisateur à identifier et corriger les erreurs de saisie. A et B ne fournissent pas d'information utile. D fait perdre les données sans aider à résoudre le problème. Niveau : intermédiaire. Source : RGAA, notion d'accessibilité numérique et aide à la correction des erreurs : https://accessibilite.numerique.gouv.fr/obligations/notions-accessibilite-numerique/"
+    },
+    {
+      "id": "q-79",
+      "theme": "Éthique et accessibilité",
+      "question": "Une équipe développe une application éducative. Pourquoi est-il préférable de tester son accessibilité avec des utilisateurs ayant des besoins variés ?",
+      "choices": [
+        "Pour remplacer toutes les vérifications techniques par des avis personnels",
+        "Pour identifier des obstacles réels d'utilisation et améliorer l'expérience de différents publics",
+        "Pour réserver l'application aux personnes qui ont participé aux tests",
+        "Pour éviter de documenter les problèmes découverts"
+      ],
+      "answer": 1,
+      "explanation": "Bonne réponse : B. La conformité au RGAA (106 critères techniques) constitue une exigence réglementaire. Cependant, le respect des critères ne garantit pas à lui seul l'accessibilité réelle du point de vue des usages. Les tests avec des utilisateurs aux besoins variés (diversité des situations de handicap) constituent une bonne pratique complémentaire essentielle pour identifier des obstacles d'usage concrets non détectés par l'audit technique seul. A oppose à tort les tests utilisateurs aux critères techniques. C exclut injustement les autres publics. D empêche le suivi des améliorations. Niveau : avancé. Sources : RGAA, notions d'accessibilité numérique : https://accessibilite.numerique.gouv.fr/obligations/notions-accessibilite-numerique/ ; CIGREF, Accessibilité numérique, mai 2026 : https://www.cigref.fr/wp/wp-content/uploads/2026/07/Accessibilite-numerique-Cigref-mai-2026-2.0.pdf"
+    },
+    {
+      "id": "q-80",
+      "theme": "Éthique et accessibilité",
+      "question": "Quelle proposition résume le mieux les quatre grands principes de l'accessibilité numérique présentés par le RGAA ?",
+      "choices": [
+        "Rapide, gratuit, récent et connecté",
+        "Visible, payant, sécurisé et privé",
+        "Simple, coloré, animé et interactif",
+        "Perceptible, utilisable, compréhensible et robuste"
+      ],
+      "answer": 3,
+      "explanation": "Bonne réponse : D. Le RGAA présente quatre principes : perceptible, utilisable, compréhensible et robuste. A, B et C proposent des caractéristiques qui ne correspondent pas à ces quatre principes. Niveau : débutant. Source : RGAA, notion d'accessibilité numérique : https://accessibilite.numerique.gouv.fr/obligations/notions-accessibilite-numerique/"
+    }
+  ]
+}

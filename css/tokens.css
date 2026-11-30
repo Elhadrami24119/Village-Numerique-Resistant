@@ -1,0 +1,145 @@
+/* Design tokens — Le Village Numérique Résistant */
+
+:root {
+  /* Colors */
+  --color-midnight-black: #0b0b0c;
+  --color-pure-white: #ffffff;
+  --color-lime-green: #c6f432;
+
+  --color-primary: #c6f432;
+  --color-on-primary: #0b0b0c;
+  --color-primary-container: #161f00;
+  --color-on-primary-container: #daff70;
+  --color-surface: #0b0b0c;
+  --color-on-surface: #ffffff;
+  --color-surface-container: #141416;
+  --color-surface-container-high: #1c1b1c;
+  --color-on-surface-variant: #adaaac;
+  --color-outline: #313031;
+  --color-outline-variant: #474647;
+
+  --color-text: var(--color-pure-white);
+  --color-text-muted: rgb(255 255 255 / 0.72);
+  --color-text-subtle: rgb(255 255 255 / 0.52);
+  --color-accent: var(--color-lime-green);
+  --color-accent-soft: rgb(198 244 50 / 0.12);
+  --color-accent-strong: rgb(198 244 50 / 0.24);
+  --color-accent-glow: rgb(198 244 50 / 0.35);
+
+  /* Glass opacities */
+  --glass-bg-04: rgb(255 255 255 / 0.04);
+  --glass-bg-06: rgb(255 255 255 / 0.06);
+  --glass-bg-07: rgb(255 255 255 / 0.07);
+  --glass-bg-08: rgb(255 255 255 / 0.08);
+  --glass-bg-10: rgb(255 255 255 / 0.10);
+  --glass-border-10: rgb(255 255 255 / 0.10);
+  --glass-border-12: rgb(255 255 255 / 0.12);
+  --glass-border-14: rgb(255 255 255 / 0.14);
+  --glass-border-16: rgb(255 255 255 / 0.16);
+  --glass-border-18: rgb(255 255 255 / 0.18);
+  --glass-border-20: rgb(255 255 255 / 0.20);
+  --glass-border-22: rgb(255 255 255 / 0.22);
+  --glass-highlight: rgb(255 255 255 / 0.16);
+  --glass-dark-80: rgb(11 11 12 / 0.80);
+  --glass-lime-10: rgb(198 244 50 / 0.10);
+  --glass-lime-15: rgb(198 244 50 / 0.15);
+
+  /* Typography */
+  --font-heading: "Nunito", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-label: "Space Mono", "Consolas", monospace;
+
+  --font-size-display-lg: 3.375rem;
+  --font-size-display-lg-mobile: 2rem;
+  --font-size-headline-lg: 2.5rem;
+  --font-size-headline-lg-mobile: 1.75rem;
+  --font-size-headline-md: 1.5rem;
+  --font-size-title-lg: 1.25rem;
+  --font-size-body-lg: 1.125rem;
+  --font-size-body-md: 1rem;
+  --font-size-body-sm: 0.875rem;
+  --font-size-label-lg: 0.9375rem;
+  --font-size-label-md: 0.8125rem;
+  --font-size-label-sm: 0.75rem;
+
+  --line-height-display-lg: 3.75rem;
+  --line-height-display-lg-mobile: 2.375rem;
+  --line-height-headline-lg: 2.875rem;
+  --line-height-headline-lg-mobile: 2.125rem;
+  --line-height-headline-md: 1.875rem;
+  --line-height-title-lg: 1.625rem;
+  --line-height-body-lg: 1.75rem;
+  --line-height-body-md: 1.5rem;
+  --line-height-body-sm: 1.25rem;
+  --line-height-label-lg: 1.25rem;
+  --line-height-label-md: 1.125rem;
+  --line-height-label-sm: 1rem;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+  --font-weight-black: 900;
+
+  /* Spacing */
+  --space-gutter-xs: 0.25rem;
+  --space-gutter-sm: 0.5rem;
+  --space-gutter-md: 1rem;
+  --space-gutter-lg: 1.5rem;
+  --space-gutter-xl: 2rem;
+  --space-section: 6rem;
+  --space-section-mobile: 5rem;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+
+  /* Radius */
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 1.5rem;
+  --radius-2xl: 1.75rem;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 8px 20px rgb(0 0 0 / 0.35);
+  --shadow-md: 0 16px 40px rgb(0 0 0 / 0.5);
+  --shadow-lg: 0 24px 64px rgb(0 0 0 / 0.65);
+  --shadow-card: inset 0 1px 0 var(--glass-highlight), 0 20px 40px rgb(0 0 0 / 0.5);
+  --shadow-card-hover: inset 0 1px 0 rgb(255 255 255 / 0.2), 0 0 32px rgb(198 244 50 / 0.18);
+  --shadow-nav: inset 0 1px 0 var(--glass-highlight), 0 16px 40px rgb(0 0 0 / 0.6);
+  --shadow-glow: 0 0 24px rgb(198 244 50 / 0.45);
+  --shadow-glow-soft: 0 0 16px rgb(198 244 50 / 0.15);
+  --shadow-platform: inset 0 1px 0 var(--glass-highlight), 0 32px 64px rgb(0 0 0 / 0.75);
+
+  /* Blur */
+  --blur-sm: 8px;
+  --blur-md: 12px;
+  --blur-lg: 20px;
+  --blur-xl: 150px;
+
+  /* Motion */
+  --duration-state: 180ms;
+  --duration-card: 240ms;
+  --ease-state: cubic-bezier(0.2, 0, 0, 1);
+  --ease-card: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Layout */
+  --container-max: 1152px;
+  --container-padding-mobile: 1.5rem;
+  --container-padding-desktop: 2rem;
+
+  /* Z-index */
+  --z-base: 0;
+  --z-dropdown: 20;
+  --z-sticky: 50;
+  --z-modal: 60;
+}

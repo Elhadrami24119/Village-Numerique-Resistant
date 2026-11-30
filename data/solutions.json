@@ -1,0 +1,1060 @@
+{
+  "version": "1.0",
+  "lastReviewed": "2026-11-29",
+  "categories": [
+    {
+      "id": "os-libres",
+      "title": "Systèmes d'exploitation et logiciels libres",
+      "description": "Comprendre ce qu'est un système d'exploitation libre, ce qu'il change pour un ordinateur ancien, et comment vérifier la compatibilité du matériel et des logiciels avant de remplacer un système."
+    },
+    {
+      "id": "outils-educatifs",
+      "title": "Outils éducatifs et bureautiques",
+      "description": "Choisir des outils pour écrire, calculer, présenter et collaborer en classe, en examinant les formats de fichiers, les licences et les conditions d'hébergement des données."
+    },
+    {
+      "id": "accessibilite",
+      "title": "Accessibilité et inclusion numérique",
+      "description": "Identifier les aides techniques qui rendent un ordinateur utilisable par des personnes en situation de handicap, et le référentiel qui permet d'évaluer l'accessibilité d'un service numérique."
+    },
+    {
+      "id": "protection-donnees",
+      "title": "Protection des données et vie privée",
+      "description": "Distinguer le chiffrement, la gestion des mots de passe et la réduction du traçage, et mesurer ce que chaque outil protège réellement, sans confondre protection et anonymat."
+    },
+    {
+      "id": "reparation",
+      "title": "Réparation et reconditionnement",
+      "description": "Situer la réparation, le réemploi, le reconditionnement et la collecte des déchets, et savoir où trouver un réparateur, un point de collecte ou une information fiable avant d'acheter."
+    },
+    {
+      "id": "guides-institutionnels",
+      "title": "Guides et ressources institutionnelles",
+      "description": "Identifier les documents de référence produits par les autorités publiques françaises, pour appuyer une décision ou préparer une activité pédagogique sur des sources vérifiables."
+    }
+  ],
+  "solutions": [
+    {
+      "id": "linux-mint",
+      "title": "Linux Mint",
+      "category": "os-libres",
+      "nature": "logiciel",
+      "editor": "Linux Mint Team",
+      "summary": "Distribution GNU/Linux grand public, conçue pour être installable sans connaissance technique et utilisable depuis une clé USB avant toute installation.",
+      "purpose": "Prolonger l'usage d'un ordinateur devenu lent sous Windows, ou disposer d'un système complet sans acheter de licence.",
+      "audience": ["Familles", "Élèves et étudiants", "Enseignants", "Bénévoles de reconditionnement"],
+      "advantages": [
+        "Installation guidée et environnement proche des habitudes Windows",
+        "Essai possible depuis une clé USB, sans écrire sur le disque",
+        "Installation en double démarrage avec Windows documentée par le projet"
+      ],
+      "limitations": [
+        "Certains logiciels métier et jeux conçus pour Windows ne fonctionnent pas",
+        "Le matériel très récent peut nécessiter des pilotes supplémentaires",
+        "Aucune licence globale : les licences varient selon les composants"
+      ],
+      "difficulty": "Débutant",
+      "cost": "gratuit",
+      "costDetails": "Téléchargement et installation gratuits, sans abonnement. Les seuls coûts sont le matériel, une clé USB et, si besoin, un accompagnement payant.",
+      "license": null,
+      "licenseNote": "La distribution ne porte pas de licence unique : la plupart des composants sont libres, mais leurs licences diffèrent d'un paquet à l'autre et certaines éditions peuvent inclure des éléments non libres. Le projet précise que les pilotes propriétaires ne sont pas installés par défaut.",
+      "platforms": ["PC (x86-64)", "Clé USB live"],
+      "officialUrl": "https://linuxmint.com/",
+      "advice": "Tester d'abord en session live, vérifier le Wi-Fi, le son et l'imprimante, puis sauvegarder les données avant d'installer.",
+      "privacyNote": "Le système ne dépend d'aucun compte en ligne pour fonctionner ; les services ajoutés ensuite (navigateur synchronisé, compte en ligne) relèvent de leurs éditeurs.",
+      "sources": [
+        {
+          "organization": "Linux Mint",
+          "title": "Frequently Asked Questions — licences et pilotes propriétaires",
+          "url": "https://linuxmint.com/faq.php"
+        },
+        {
+          "organization": "Linux Mint",
+          "title": "Site officiel — présentation et gratuité",
+          "url": "https://linuxmint.com/"
+        }
+      ],
+      "lastVerified": "2026-11-29",
+      "verificationStatus": "vérifié"
+    },
+    {
+      "id": "fedora-workstation",
+      "title": "Fedora Workstation",
+      "category": "os-libres",
+      "nature": "logiciel",
+      "editor": "Fedora Project (sponsorisé par Red Hat)",
+      "summary": "Édition de bureau de Fedora Linux, construite autour de GNOME et de logiciels libres, avec des versions régulières suivies environ treize mois chacune.",
+      "purpose": "Disposer d'un bureau Linux à jour sur du matériel récent, avec un écosystème logiciel large et des choix techniques proches des projets amont.",
+      "audience": ["Étudiants en informatique", "Enseignants", "Utilisateurs avancés"],
+      "advantages": [
+        "Bureau GNOME soigné et proche des versions amont",
+        "Versions régulières, chacune mise à jour pendant environ treize mois",
+        "Documentation abondante et projet soutenu par Red Hat"
+      ],
+      "limitations": [
+        "Rythme de mise à jour soutenu : une version majeure par an environ à installer ou à mettre à niveau",
+        "Moins adapté au matériel très ancien que des distributions légères",
+        "Les logiciels ou pilotes propriétaires ne figurent pas dans les dépôts officiels et supposent des dépôts tiers"
+      ],
+      "difficulty": "Intermédiaire",
+      "cost": "gratuit",
+      "costDetails": "Téléchargement et utilisation gratuits, sans abonnement ni compte. Les coûts éventuels concernent le matériel, l'accompagnement et les services tiers ajoutés après installation.",
+      "license": "GNU GPL v2 pour la distribution comme œuvre collective",
+      "licenseNote": "La documentation juridique du projet indique que la distribution, en tant qu'œuvre collective, est distribuée sous GNU GPL v2, mais que chaque composant conserve sa propre licence. Il ne faut donc pas affirmer que chaque paquet ou firmware est sous GPLv2.",
+      "platforms": ["PC (x86-64)"],
+      "officialUrl": "https://fedoraproject.org/workstation/",
+      "advice": "Vérifier la compatibilité du matériel avant l'installation ; pour un ordinateur ancien, préférer une distribution plus légère.",
+      "privacyNote": "Aucun compte en ligne n'est nécessaire pour installer ou utiliser le système ; les services ajoutés ensuite relèvent de leurs éditeurs.",
+      "sources": [
+        {
+          "organization": "Fedora Project",
+          "title": "Legal:Distribution — licence de la distribution comme œuvre collective",
+          "url": "https://fedoraproject.org/wiki/Legal:Distribution"
+        },
+        {
+          "organization": "Fedora Project",
+          "title": "Distribution — présentation des éditions Fedora Linux",
+          "url": "https://fedoraproject.org/wiki/Distribution"
+        },
+        {
+          "organization": "Fedora Project",
+          "title": "Packaging:LicensingGuidelines — règles de licence des paquets",
+          "url": "https://fedoraproject.org/wiki/Packaging:LicensingGuidelines"
+        },
+        {
+          "organization": "Fedora Project",
+          "title": "Fedora Workstation — présentation officielle",
+          "url": "https://fedoraproject.org/en/workstation/"
+        }
+      ],
+      "lastVerified": "2026-11-29",
+      "verificationStatus": "vérifié"
+    },
+    {
+      "id": "emmabuntus",
+      "title": "Emmabuntüs",
+      "category": "os-libres",
+      "nature": "logiciel",
+      "editor": "Collectif Emmabuntüs",
+      "summary": "Distribution GNU/Linux dérivée de Debian, préparée pour le reconditionnement d'ordinateurs donnés à des associations, avec un dock à trois niveaux adapté aux débutants.",
+      "purpose": "Remettre en service des machines anciennes dans un cadre associatif, sans avoir à configurer les logiciels un par un.",
+      "audience": ["Associations", "Ateliers de reconditionnement", "Familles", "Bénévoles"],
+      "advantages": [
+        "Logiciels préinstallés et prêts à l'emploi",
+        "Version 32 bits destinée au matériel ancien",
+        "Démarche conçue pour le réemploi solidaire et l'installation hors ligne"
+      ],
+      "limitations": [
+        "Aucune licence globale publiée pour la distribution elle-même",
+        "Certains logiciels ou formats propriétaires nécessitent des ajouts manuels",
+        "Documentation et communauté plus réduites que celles des grandes distributions"
+      ],
+      "difficulty": "Débutant",
+      "cost": "gratuit",
+      "costDetails": "Téléchargement et installation gratuits. Les frais réels sont le matériel, les consommables et le temps d'accompagnement ; aucun service payant n'est requis.",
+      "license": null,
+      "licenseNote": "Aucune licence globale n'est publiée pour la distribution : les composants héritent des licences de Debian et de leurs projets respectifs. Le site est publié sous CC BY-SA, ce qui ne renseigne pas sur la licence du système.",
+      "platforms": ["PC (32 bits)", "PC (64 bits)"],
+      "officialUrl": "https://emmabuntus.org/",
+      "advice": "Télécharger depuis le site officiel et vérifier l'empreinte du fichier ; prévenir les bénéficiaires que certains logiciels propriétaires ne sont pas inclus.",
+      "privacyNote": "Installation utilisable hors ligne ; aucun compte en ligne n'est requis pour le fonctionnement du système.",
+      "sources": [
+        {
+          "organization": "Collectif Emmabuntüs",
+          "title": "La distribution — base Debian, objectif de reconditionnement",
+          "url": "https://emmabuntus.org/la-distribution/"
+        },
+        {
+          "organization": "Collectif Emmabuntüs",
+          "title": "Accueil — présentation du collectif et de la distribution",
+          "url": "https://emmabuntus.org/"
+        }
+      ],
+      "lastVerified": "2026-11-29",
+      "verificationStatus": "partiel"
+    },
+    {
+      "id": "debian",
+      "title": "Debian",
+      "category": "os-libres",
+      "nature": "logiciel",
+      "editor": "Projet Debian",
+      "summary": "Distribution GNU/Linux développée par une communauté indépendante, dont le contrat social impose un système composé de logiciels libres au sens de ses propres directives.",
+      "purpose": "Disposer d'un système stable, documenté et indépendant d'un éditeur unique, sur poste de travail comme sur serveur.",
+      "audience": ["Enseignants", "Étudiants", "Administrateurs", "Bénévoles"],
+      "advantages": [
+        "Très large base de paquets logiciels",
+        "Stabilité privilégiée et cycles de support longs",
+        "Cadre éthique explicite : Contrat social et Directives pour le logiciel libre (DFSG)"
+      ],
+      "limitations": [
+        "Installation moins guidée que celle de Linux Mint",
+        "Du matériel récent peut demander des pilotes ou firmwares non libres, proposés dans des dépôts séparés",
+        "Le rythme des versions stables peut être trop lent pour du matériel très récent"
+      ],
+      "difficulty": "Intermédiaire",
+      "cost": "gratuit",
+      "costDetails": "Téléchargement, installation et mises à jour gratuits. Les coûts éventuels concernent le matériel, l'hébergement d'un miroir et l'accompagnement.",
+      "license": "Contrat social et DFSG (système 100 % libre)",
+      "licenseNote": "Le Contrat social et les DFSG définissent ce que le projet considère comme libre ; ils ne constituent pas une licence unique. Chaque paquet conserve sa licence, et des dépôts non libres existent séparément du système.",
+      "platforms": ["PC (x86-64)", "Serveurs", "Architectures multiples"],
+      "officialUrl": "https://www.debian.org/",
+      "advice": "Lire la documentation d'installation avant de démarrer et vérifier la disponibilité des firmwares nécessaires au Wi-Fi sur le matériel visé.",
+      "privacyNote": "Aucun compte en ligne n'est requis pour installer ou utiliser le système.",
+      "sources": [
+        {
+          "organization": "Projet Debian",
+          "title": "Contrat social Debian et Directives pour le logiciel libre",
+          "url": "https://www.debian.org/social_contract"
+        }
+      ],
+      "lastVerified": "2026-11-29",
+      "verificationStatus": "vérifié"
+    },
+    {
+      "id": "libreoffice",
+      "title": "LibreOffice",
+      "category": "outils-educatifs",
+      "nature": "logiciel",
+      "editor": "The Document Foundation",
+      "summary": "Suite bureautique complète comprenant un traitement de texte, un tableur, un outil de présentation et un module de dessin.",
+      "purpose": "Rédiger, calculer et présenter des documents avec des formats ouverts, sans dépendre d'une suite commerciale ni d'un abonnement.",
+      "audience": ["Élèves et étudiants", "Enseignants", "Familles", "Personnels administratifs"],
+      "advantages": [
+        "Suite complète installable hors ligne, sans compte",
+        "Format ouvert ODF et lecture des formats de Microsoft Office",
+        "Export PDF fiable pour un partage dont la mise en page doit rester fixe"
+      ],
+      "limitations": [
+        "La mise en page de documents Word complexes peut se décaler",
+        "Certaines macros VBA ne sont pas compatibles",
+        "L'interface diffère de Microsoft Office : un temps d'adaptation est nécessaire"
+      ],
+      "difficulty": "Débutant",
+      "cost": "gratuit",
+      "costDetails": "Téléchargement, installation et utilisation gratuits, sans abonnement ni compte. Aucun frais d'hébergement : le logiciel s'installe localement.",
+      "license": "MPL 2.0",
+      "licenseNote": "Le projet est distribué sous Mozilla Public License 2.0 ; les contributions sont également proposées sous LGPL 3+. Certains composants tiers peuvent relever d'autres licences libres.",
+      "platforms": ["Windows", "macOS", "Linux"],
+      "officialUrl": "https://www.libreoffice.org/",
+      "advice": "Enregistrer les documents de travail au format ODF, et exporter en PDF pour un partage dont la mise en page doit rester identique.",
+      "privacyNote": "Le traitement des documents est local ; aucun service en ligne n'est nécessaire.",
+      "sources": [
+        {
+          "organization": "The Document Foundation",
+          "title": "Licenses — conditions de licence de LibreOffice",
+          "url": "https://www.libreoffice.org/about-us/licenses"
+        }
+      ],
+      "lastVerified": "2026-11-29",
+      "verificationStatus": "vérifié"
+    },
+    {
+      "id": "openboard",
+      "title": "OpenBoard",
+      "category": "outils-educatifs",
+      "nature": "logiciel",
+      "editor": "Communauté OpenBoard",
+      "summary": "Logiciel de tableau blanc interactif destiné à la classe, utilisable avec un tableau numérique, un vidéoprojecteur ou une tablette.",
+      "purpose": "Animer une séance en projetant et annotant des documents, sans dépendre d'un logiciel lié à un matériel propriétaire.",
+      "audience": ["Enseignants", "Formateurs"],
+      "advantages": [
+        "Fonctionne avec ou sans tableau blanc interactif",
+        "Documents et annotations enregistrables pour réutilisation",
+        "Interface pensée pour le travail de classe"
+      ],
+      "limitations": [
+        "Moins de fonctionnalités que certains logiciels commerciaux de tableau interactif",
+        "L'installation et les pilotes du matériel peuvent nécessiter l'aide d'un technicien",
+        "La documentation est inégalement traduite selon les langues"
+      ],
+      "difficulty": "Débutant",
+      "cost": "gratuit",
+      "costDetails": "Téléchargement et utilisation gratuits, sans inscription. Les frais éventuels concernent le matériel de projection et l'accompagnement technique.",
+      "license": "GPLv3",
+      "licenseNote": null,
+      "platforms": ["Windows 10 ou ultérieur", "macOS 12 ou ultérieur", "Linux"],
+      "officialUrl": "https://openboard.ch/",
+      "advice": "Tester le logiciel avec le matériel de la salle avant la séance et enregistrer les tableaux au format du logiciel pour les réutiliser.",
+      "privacyNote": "Les documents restent sur l'ordinateur ; aucun compte en ligne n'est requis.",
+      "sources": [
+        {
+          "organization": "OpenBoard",
+          "title": "Présentation officielle — licence et plateformes",
+          "url": "https://openboard.ch/index.en.html"
+        },
+        {
+          "organization": "OpenBoard",
+          "title": "Page de téléchargement — versions et systèmes compatibles",
+          "url": "https://openboard.ch/en/download"
+        }
+      ],
+      "lastVerified": "2026-11-29",
+      "verificationStatus": "vérifié"
+    },
+    {
+      "id": "digiboard",
+      "title": "Digiboard",
+      "category": "outils-educatifs",
+      "nature": "service",
+      "editor": "La Digitale (Emmanuel Zimmert)",
+      "summary": "Application en ligne de tableaux blancs collaboratifs, développée pour la classe, dont le code source est publié et qui peut être auto-hébergée.",
+      "purpose": "Faire travailler un groupe sur un même tableau, en présentiel ou à distance, sans installer de logiciel.",
+      "audience": ["Enseignants", "Élèves et étudiants", "Formateurs"],
+      "advantages": [
+        "Aucune installation : tout se fait dans le navigateur",
+        "Code source publié, auto-hébergement possible",
+        "Outil conçu pour un usage pédagogique, sans publicité"
+      ],
+      "limitations": [
+        "Les contenus sont hébergés par l'éditeur si l'on utilise le service en ligne",
+        "L'auto-hébergement suppose un serveur et des compétences d'administration",
+        "Fonctionnalités plus limitées qu'un tableau blanc commercial complet"
+      ],
+      "difficulty": "Débutant",
+      "cost": "gratuit",
+      "costDetails": "Le service en ligne est gratuit et financé par les dons. L'auto-hébergement est possible sans frais de licence, mais implique des coûts de serveur, de sauvegarde et d'administration.",
+      "license": "AGPLv3",
+      "licenseNote": "Licence vérifiée dans le dépôt officiel du projet. Deux ressources incluses relèvent d'autres licences : la fonte Material Icons (Apache 2.0) et la fonte Mona Sans Expanded (SIL OFL 1.1). Cette licence ne vaut que pour Digiboard, pas pour les autres outils de La Digitale.",
+      "platforms": ["Navigateur web"],
+      "officialUrl": "https://digiboard.app/",
+      "advice": "Pour un usage avec des mineurs, privilégier l'instance de l'éditeur ou une instance hébergée par l'établissement, et ne pas y déposer de données personnelles sensibles.",
+      "privacyNote": "Service en ligne : les tableaux et fichiers téléversés sont hébergés par l'éditeur, qui indique OVH pour les fichiers des applications autres que Digiquiz et Digistrip.",
+      "sources": [
+        {
+          "organization": "La Digitale",
+          "title": "Dépôt officiel du code source — licence et composants tiers",
+          "url": "https://codeberg.org/ladigitale/digiboard"
+        },
+        {
+          "organization": "La Digitale",
+          "title": "Digiboard — service en ligne",
+          "url": "https://digiboard.app/"
+        }
+      ],
+      "lastVerified": "2026-11-29",
+      "verificationStatus": "vérifié"
+    },
+    {
+      "id": "nextcloud",
+      "title": "Nextcloud",
+      "category": "outils-educatifs",
+      "nature": "logiciel",
+      "editor": "Nextcloud GmbH",
+      "summary": "Plateforme de stockage et de collaboration auto-hébergeable : fichiers, calendrier, contacts et partage entre utilisateurs.",
+      "purpose": "Reprendre le contrôle de ses fichiers et de son calendrier sans dépendre d'un service grand public.",
+      "audience": ["Établissements", "Collectivités", "Enseignants", "Administrateurs"],
+      "advantages": [
+        "Logiciel libre, sans limite de licence ni d'utilisateurs",
+        "Accès par navigateur et clients de bureau et mobiles",
+        "Écosystème d'applications extensible selon l'installation"
+      ],
+      "limitations": [
+        "L'auto-hébergement exige un serveur, des sauvegardes et une personne compétente",
+        "La sécurité dépend de la configuration et des mises à jour, pas du seul fait d'héberger soi-même",
+        "Les fonctions bureautiques et de visioconférence demandent des composants supplémentaires"
+      ],
+      "difficulty": "Avancé",
+      "cost": "gratuit_avec_frais",
+      "costDetails": "Le logiciel serveur est gratuit et sans limite d'utilisateurs. L'auto-hébergement entraîne des frais de serveur, de stockage, de sauvegarde, d'électricité et de temps d'administration. L'éditeur propose par ailleurs un abonnement Enterprise à partir de 71,29 € par utilisateur et par an (offre Standard, dès 100 utilisateurs, tarif public relevé le 29 novembre 2026), qui apporte support et correctifs anticipés, mais pas l'hébergement.",
+      "license": "AGPLv3",
+      "licenseNote": "Le serveur communautaire est sous AGPLv3. Les applications tierces et les composants ajoutés peuvent relever d'autres licences ; l'abonnement Enterprise est un contrat de service et non une licence différente du logiciel.",
+      "platforms": ["Serveur Linux", "Navigateur web", "Clients Windows, macOS, Linux, Android, iOS"],
+      "officialUrl": "https://nextcloud.com/",
+      "advice": "Estimer le coût complet (serveur, sauvegardes, temps d'administration) avant de choisir l'auto-hébergement ; pour un petit établissement, comparer avec une instance hébergée par un tiers.",
+      "privacyNote": "En auto-hébergement, la confidentialité dépend de l'administrateur du serveur et de ses sauvegardes ; un hébergement tiers applique sa propre politique.",
+      "sources": [
+        {
+          "organization": "Nextcloud GmbH",
+          "title": "FAQ — licence AGPLv3 et distinctions entre offres",
+          "url": "https://nextcloud.com/faq/"
+        },
+        {
+          "organization": "Nextcloud GmbH",
+          "title": "Tarifs Enterprise — offres Standard, Premium et Ultimate",
+          "url": "https://nextcloud.com/pricing"
+        }
+      ],
+      "lastVerified": "2026-11-29",
+      "verificationStatus": "vérifié"
+    },
+    {
+      "id": "nvda",
+      "title": "NVDA",
+      "category": "accessibilite",
+      "nature": "logiciel",
+      "editor": "NV Access",
+      "summary": "Lecteur d'écran libre pour Windows, qui restitue par synthèse vocale et en braille le contenu affiché à l'écran.",
+      "purpose": "Rendre un ordinateur Windows utilisable par une personne aveugle ou malvoyante, sans acheter de lecteur d'écran commercial.",
+      "audience": ["Élèves et étudiants en situation de handicap visuel", "Enseignants", "Familles", "Structures d'accompagnement"],
+      "advantages": [
+        "Gratuit et open source, y compris pour un usage professionnel",
+        "Synthèse vocale intégrée dans de nombreuses langues, dont le français",
+        "Documentation abondante et communauté active"
+      ],
+      "limitations": [
+        "Windows uniquement",
+        "La prise en main demande un apprentissage : les raccourcis ne sont pas intuitifs au départ",
+        "Le rendu dépend des applications : un logiciel mal conçu reste difficile à parcourir"
+      ],
+      "difficulty": "Débutant",
+      "cost": "gratuit",
+      "costDetails": "Téléchargement et utilisation gratuits, sans abonnement. Les formations et certifications proposées par l'éditeur sont payantes et facultatives.",
+      "license": "GPL v2 ou ultérieure",
+      "licenseNote": "La licence comporte deux exceptions documentées (composants non GPL de plugins et de pilotes, code distribuable Microsoft) ; certains composants embarqués relèvent d'autres licences libres.",
+      "platforms": ["Windows"],
+      "officialUrl": "https://www.nvaccess.org/",
+      "advice": "Commencer par la touche NVDA pour activer ou désactiver la voix, puis suivre la documentation officielle ; prévoir une séance d'accompagnement pour les premiers usages.",
+      "privacyNote": "La synthèse vocale intégrée fonctionne localement ; aucun service en ligne n'est nécessaire pour lire l'écran.",
+      "sources": [
+        {
+          "organization": "NV Access",
+          "title": "Site officiel — présentation de NVDA et de l'organisme",
+          "url": "https://www.nvaccess.org/"
+        },
+        {
+          "organization": "NV Access",
+          "title": "Guide de l'utilisateur NVDA — licence et fonctionnalités",
+          "url": "https://download.nvaccess.org/releases/2026.3/documentation/userGuide.html"
+        }
+      ],
+      "lastVerified": "2026-11-29",
+      "verificationStatus": "vérifié"
+    },
+    {
+      "id": "thorium-reader",
+      "title": "Thorium Reader",
+      "category": "accessibilite",
+      "nature": "logiciel",
+      "editor": "EDRLab",
+      "summary": "Lecteur de livres numériques EPUB, PDF et DAISY, conçu pour la lecture longue et l'accessibilité.",
+      "purpose": "Lire des livres numériques empruntés ou téléchargés, y compris des ouvrages protégés, avec un confort de lecture réglable.",
+      "audience": ["Élèves et étudiants", "Enseignants", "Bibliothèques", "Personnes dyslexiques ou malvoyantes"],
+      "advantages": [
+        "Réglages fins de typographie, d'espacement et de thème",
+        "Compatible avec les lecteurs d'écran et la navigation au clavier",
+        "Gère les formats ouverts EPUB et DAISY, ainsi que le PDF"
+      ],
+      "limitations": [
+        "Ce n'est pas un outil de production : il ne modifie pas les livres",
+        "Certains livres protégés par un système propriétaire ne s'ouvrent pas",
+        "L'interface est sobre, avec peu d'aides à la découverte"
+      ],
+      "difficulty": "Débutant",
+      "cost": "gratuit",
+      "costDetails": "Application gratuite, sans publicité ni abonnement. Les livres eux-mêmes peuvent être payants ou empruntés selon la bibliothèque.",
+      "license": "BSD 3-Clause",
+      "licenseNote": null,
+      "platforms": ["Windows 10 ou ultérieur", "macOS", "Linux"],
+      "officialUrl": "https://thorium.edrlab.org/",
+      "advice": "Essayer les réglages d'espacement et de police avant de conclure qu'un livre est illisible ; vérifier le format du fichier si l'ouverture échoue.",
+      "privacyNote": "La lecture se fait localement ; aucune synchronisation n'est obligatoire.",
+      "sources": [
+        {
+          "organization": "EDRLab",
+          "title": "Licence de Thorium Reader",
+          "url": "https://thorium.edrlab.org/en/th3/900_about_thorium/913_licence"
+        },
+        {
+          "organization": "EDRLab",
+          "title": "Présentation de Thorium Reader",
+          "url": "https://www.edrlab.org/software/thorium-reader"
+        }
+      ],
+      "lastVerified": "2026-11-29",
+      "verificationStatus": "vérifié"
+    },
+    {
+      "id": "subtitle-edit",
+      "title": "Subtitle Edit",
+      "category": "accessibilite",
+      "nature": "logiciel",
+      "editor": "Projet Subtitle Edit",
+      "summary": "Éditeur de sous-titres qui permet de créer, synchroniser, corriger et traduire des fichiers de sous-titres pour la vidéo.",
+      "purpose": "Rendre une vidéo accessible aux personnes sourdes ou malentendantes, et préparer des sous-titres pour des contenus pédagogiques.",
+      "audience": ["Enseignants", "Élèves et étudiants", "Médiathèques", "Associations"],
+      "advantages": [
+        "Prise en charge de très nombreux formats de sous-titres",
+        "Outils de synchronisation sur la forme d'onde du son",
+        "Fonctions de correction orthographique et de traduction"
+      ],
+      "limitations": [
+        "Interface dense : de nombreuses fonctions ne sont pas indispensables au départ",
+        "Un sous-titrage de qualité demande du temps et une relecture humaine",
+        "Sous Linux, les fonctions vidéo reposent sur des composants externes"
+      ],
+      "difficulty": "Intermédiaire",
+      "cost": "gratuit",
+      "costDetails": "Logiciel gratuit et open source, sans publicité ni version payante. Aucun frais d'hébergement : le traitement est local.",
+      "license": "MIT",
+      "licenseNote": null,
+      "platforms": ["Windows", "Linux", "macOS"],
+      "officialUrl": "https://www.nikse.dk/SubtitleEdit",
+      "advice": "Vérifier la synchronisation sur plusieurs passages du texte, pas seulement au début ; relire les sous-titres produits automatiquement avant diffusion.",
+      "privacyNote": "Les vidéos et les sous-titres sont traités localement.",
+      "sources": [
+        {
+          "organization": "Subtitle Edit",
+          "title": "FAQ officielle — licence MIT et plateformes",
+          "url": "https://subtitleedit.github.io/subtitleedit/faq.html"
+        },
+        {
+          "organization": "Subtitle Edit",
+          "title": "Site officiel de l'éditeur",
+          "url": "https://www.nikse.dk/SubtitleEdit"
+        }
+      ],
+      "lastVerified": "2026-11-29",
+      "verificationStatus": "vérifié"
+    },
+    {
+      "id": "rgaa",
+      "title": "RGAA",
+      "category": "accessibilite",
+      "nature": "referentiel",
+      "editor": "DINUM (Direction interministérielle du numérique)",
+      "summary": "Référentiel public français qui définit 106 critères pour évaluer et améliorer l'accessibilité des sites et services numériques.",
+      "purpose": "Disposer d'une méthode commune pour vérifier qu'un site est utilisable par des personnes en situation de handicap et prioriser les corrections.",
+      "audience": ["Enseignants", "Élèves et étudiants en développement web", "Concepteurs de sites", "Collectivités"],
+      "advantages": [
+        "Méthode officielle, avec critères et tests associés",
+        "Version 4.1.2 disponible en PDF et en ODT",
+        "Complète les normes internationales d'accessibilité"
+      ],
+      "limitations": [
+        "Ce n'est pas un outil d'assistance : il ne lit pas l'écran et ne corrige rien automatiquement",
+        "La conformité s'établit par un audit complet, pas par l'installation d'un logiciel",
+        "Une version 5 est en préparation, avec une publication annoncée pour la fin 2026"
+      ],
+      "difficulty": "Intermédiaire",
+      "cost": "gratuit",
+      "costDetails": "Consultation et téléchargement gratuits. Une mise en conformité réelle peut nécessiter l'accompagnement d'un auditeur, qui est payant.",
+      "license": "Licence Ouverte Etalab 2.0",
+      "licenseNote": "Cette licence couvre les textes publiés sur le site du RGAA ; elle ne préjuge pas des licences des sites ou des outils audités.",
+      "platforms": [],
+      "officialUrl": "https://accessibilite.numerique.gouv.fr/",
+      "advice": "Commencer par les critères structurants (titres, alternatives textuelles, contrastes, navigation au clavier) avant de traiter les points de détail.",
+      "privacyNote": "Consultation libre, sans compte.",
+      "sources": [
+        {
+          "organization": "DINUM",
+          "title": "Référentiel général d'amélioration de l'accessibilité — version 4.1.2 et 106 critères",
+          "url": "https://accessibilite.numerique.gouv.fr/"
+        },
+        {
+          "organization": "DINUM",
+          "title": "RGAA 4.1.2 — document PDF officiel",
+          "url": "https://accessibilite.numerique.gouv.fr/doc/RGAA-v4.1.2.pdf"
+        }
+      ],
+      "lastVerified": "2026-11-29",
+      "verificationStatus": "vérifié"
+    },
+    {
+      "id": "keepassxc",
+      "title": "KeePassXC",
+      "category": "protection-donnees",
+      "nature": "logiciel",
+      "editor": "KeePassXC Team",
+      "summary": "Gestionnaire de mots de passe hors ligne qui conserve les identifiants dans une base chiffrée, sur l'ordinateur de l'utilisateur.",
+      "purpose": "Éviter la réutilisation de mots de passe faibles sans confier ses identifiants à un service en ligne.",
+      "audience": ["Enseignants", "Personnels administratifs", "Familles", "Élèves et étudiants"],
+      "advantages": [
+        "Base chiffrée stockée localement, sans cloud imposé",
+        "Génération de mots de passe et remplissage automatique",
+        "Disponible sur Windows, macOS et Linux"
+      ],
+      "limitations": [
+        "La sécurité dépend de la solidité du mot de passe principal et de la qualité des sauvegardes",
+        "Aucune récupération n'est possible si le mot de passe principal est perdu",
+        "La synchronisation entre appareils n'est pas assurée par l'application : elle doit être organisée"
+      ],
+      "difficulty": "Débutant",
+      "cost": "gratuit",
+      "costDetails": "Logiciel gratuit et open source, sans abonnement ni service cloud. Les coûts éventuels concernent une sauvegarde ou un support externe.",
+      "license": "GPLv3",
+      "licenseNote": null,
+      "platforms": ["Windows", "macOS", "Linux"],
+      "officialUrl": "https://keepassxc.org/",
+      "advice": "Choisir une phrase de passe longue et la mémoriser, puis sauvegarder la base sur un support distinct. Le visa ANSSI-CSPN-2025/16 a été délivré le 17 novembre 2025 pour la version 2.7.9 sous Windows 10, avec des restrictions d'usage ; il ne couvre ni la version 2.8.0 ni les autres configurations.",
+      "privacyNote": "La base reste un fichier local, non synchronisé par l'application : la confidentialité dépend de l'emplacement de sauvegarde choisi.",
+      "sources": [
+        {
+          "organization": "KeePassXC Team",
+          "title": "Audits et certifications — périmètre du visa ANSSI",
+          "url": "https://keepassxc.org/audits"
+        },
+        {
+          "organization": "ANSSI",
+          "title": "Rapport de certification ANSSI-CSPN-2025/16 — KeePassXC 2.7.9",
+          "url": "https://messervices.cyber.gouv.fr/visas/ANSSI-CSPN-2025-16-rapport.pdf"
+        }
+      ],
+      "lastVerified": "2026-11-29",
+      "verificationStatus": "vérifié"
+    },
+    {
+      "id": "mozilla-firefox",
+      "title": "Mozilla Firefox",
+      "category": "protection-donnees",
+      "nature": "logiciel",
+      "editor": "Mozilla",
+      "summary": "Navigateur web libre, développé par Mozilla, disponible sur ordinateur et sur mobile.",
+      "purpose": "Naviguer avec un navigateur indépendant et paramétrable, et réduire le suivi publicitaire entre les sites.",
+      "audience": ["Tout public", "Élèves et étudiants", "Enseignants", "Collectivités"],
+      "advantages": [
+        "Code source ouvert et développement indépendant d'un système d'exploitation",
+        "Réglages de protection renforcée contre le pistage",
+        "Extensions nombreuses, dont des bloqueurs de contenu"
+      ],
+      "limitations": [
+        "La protection contre le pistage ne rend pas anonyme",
+        "Certains sites professionnels optimisés pour un autre navigateur peuvent mal s'afficher",
+        "Des fonctions de synchronisation et de télémétrie existent et doivent être paramétrées"
+      ],
+      "difficulty": "Débutant",
+      "cost": "gratuit",
+      "costDetails": "Téléchargement et utilisation gratuits, sans abonnement. Aucun frais d'hébergement : le navigateur s'installe localement.",
+      "license": "MPL 2.0",
+      "licenseNote": "La majorité du code est sous MPL 2.0 ; le reste est distribué sous diverses licences libres. Les marques Firefox et Mozilla ne sont pas couvertes par la licence du code.",
+      "platforms": ["Windows", "macOS", "Linux", "Android", "iOS"],
+      "officialUrl": "https://www.mozilla.org/firefox/",
+      "advice": "Vérifier les réglages de protection renforcée et désactiver la télémétrie si elle n'est pas souhaitée ; garder le navigateur à jour.",
+      "privacyNote": "Le navigateur peut se connecter à des services Mozilla (synchronisation, rapports) ; ces fonctions sont paramétrables et ne sont pas nécessaires à la navigation.",
+      "sources": [
+        {
+          "organization": "Mozilla",
+          "title": "Licences du code source de Firefox",
+          "url": "https://raw.githubusercontent.com/mozilla/gecko-dev/master/toolkit/content/license.html"
+        },
+        {
+          "organization": "Mozilla",
+          "title": "Mozilla Public License 2.0",
+          "url": "https://www.mozilla.org/MPL/2.0/"
+        }
+      ],
+      "lastVerified": "2026-11-29",
+      "verificationStatus": "vérifié"
+    },
+    {
+      "id": "ublock-origin",
+      "title": "uBlock Origin",
+      "category": "protection-donnees",
+      "nature": "logiciel",
+      "editor": "Raymond Hill et contributeurs",
+      "summary": "Extension de blocage des contenus publicitaires et des traqueurs, disponible pour les principaux navigateurs de bureau.",
+      "purpose": "Réduire le pistage et alléger les pages, sans installer de logiciel séparé.",
+      "audience": ["Tout public", "Établissements", "Enseignants"],
+      "advantages": [
+        "Filtrage local, sans service intermédiaire",
+        "Listes de filtres maintenues par une communauté",
+        "Effet mesurable sur le poids des pages et la vitesse de chargement"
+      ],
+      "limitations": [
+        "Ne protège pas de tout le pistage : les traceurs intégrés au site lui-même restent possibles",
+        "Certains sites détectent les bloqueurs et refusent l'accès",
+        "Le blocage peut casser des fonctionnalités légitimes, à ajuster site par site"
+      ],
+      "difficulty": "Débutant",
+      "cost": "gratuit",
+      "costDetails": "Extension gratuite, sans publicité ni version payante. Aucun frais d'hébergement.",
+      "license": "GPLv3",
+      "licenseNote": null,
+      "platforms": ["Firefox", "Navigateurs fondés sur Chromium", "Thunderbird"],
+      "officialUrl": "https://github.com/gorhill/uBlock",
+      "advice": "Commencer avec les listes par défaut ; en cas de site cassé, désactiver le blocage pour ce site plutôt que de retirer l'extension.",
+      "privacyNote": "Le filtrage a lieu dans le navigateur ; les listes de filtres sont téléchargées depuis leurs dépôts.",
+      "sources": [
+        {
+          "organization": "uBlock Origin",
+          "title": "Dépôt officiel — licence, plateformes et documentation",
+          "url": "https://github.com/gorhill/uBlock"
+        }
+      ],
+      "lastVerified": "2026-11-29",
+      "verificationStatus": "vérifié"
+    },
+    {
+      "id": "cryptomator",
+      "title": "Cryptomator",
+      "category": "protection-donnees",
+      "nature": "logiciel",
+      "editor": "Skymatic GmbH",
+      "summary": "Logiciel de chiffrement côté client pour les fichiers stockés dans un espace de stockage en ligne.",
+      "purpose": "Empêcher le fournisseur de stockage de lire le contenu et les noms des fichiers, tout en continuant à utiliser un service grand public.",
+      "audience": ["Enseignants", "Personnels administratifs", "Familles", "Élèves et étudiants"],
+      "advantages": [
+        "Chiffrement effectué avant l'envoi vers le stockage en ligne",
+        "Compatible avec la plupart des services de stockage",
+        "Version de bureau gratuite et code source publié"
+      ],
+      "limitations": [
+        "Le chiffrement protège la confidentialité, pas l'anonymat",
+        "La perte du mot de passe rend les fichiers irrécupérables",
+        "Sur mobile, la version gratuite est limitée à la lecture seule"
+      ],
+      "difficulty": "Intermédiaire",
+      "cost": "freemium",
+      "costDetails": "Version de bureau gratuite. Sur Android et iOS, l'application est gratuite en lecture seule ; l'accès complet est un achat unique de 29,99 € par plateforme (tarif public relevé le 29 novembre 2026, variable selon la région et la boutique), ou un abonnement sur Android. L'offre Cryptomator Hub est payante et distincte.",
+      "license": "GPLv3",
+      "licenseNote": "Le projet est sous double licence : GPLv3 pour les usages libres, licence commerciale pour les intégrations propriétaires. Les applications distribuées par les boutiques mobiles conservent leurs propres conditions.",
+      "platforms": ["Windows", "macOS", "Linux", "Android", "iOS"],
+      "officialUrl": "https://cryptomator.org/",
+      "advice": "Choisir un mot de passe long et le conserver hors du stockage en ligne ; tester la restauration d'un fichier avant de confier des documents importants au coffre.",
+      "privacyNote": "Le chiffrement a lieu sur l'appareil avant l'envoi : le fournisseur de stockage ne voit ni le contenu ni les noms en clair. La protection dépend de la solidité du mot de passe.",
+      "sources": [
+        {
+          "organization": "Skymatic GmbH",
+          "title": "Tarifs — offres individuelles, mobiles et Hub",
+          "url": "https://cryptomator.org/pricing"
+        },
+        {
+          "organization": "Skymatic GmbH",
+          "title": "Documentation Android — versions et conditions d'accès",
+          "url": "https://docs.cryptomator.org/android/setup/"
+        }
+      ],
+      "lastVerified": "2026-11-29",
+      "verificationStatus": "vérifié"
+    },
+    {
+      "id": "envie",
+      "title": "Envie",
+      "category": "reparation",
+      "nature": "service",
+      "editor": "Fédération Envie",
+      "summary": "Réseau d'entreprises d'insertion qui collecte, reconditionne et revend des équipements électriques et électroniques, avec une garantie nationale de deux ans sur l'électroménager rénové.",
+      "purpose": "Acheter un appareil reconditionné garanti plutôt que neuf, ou déposer un appareil usagé dans une filière de réemploi et de recyclage.",
+      "audience": ["Familles", "Étudiants", "Collectivités", "Associations"],
+      "advantages": [
+        "Appareils reconditionnés garantis deux ans selon le réseau",
+        "Prix inférieurs de 30 à 60 % au neuf selon les produits",
+        "Collecte et traitement des DEEE, avec emplois en insertion"
+      ],
+      "limitations": [
+        "L'offre dépend des points de vente présents sur le territoire",
+        "Le choix de modèles est plus restreint que dans le neuf",
+        "Un appareil reconditionné reste un appareil d'occasion : vérifier l'état et la garantie"
+      ],
+      "difficulty": "Débutant",
+      "cost": "payant",
+      "costDetails": "L'achat d'un appareil reconditionné est payant ; le prix varie selon le modèle et le point de vente. La collecte des appareils usagés est organisée par le réseau, avec des conditions propres à chaque structure.",
+      "license": null,
+      "licenseNote": "Envie est un réseau d'entreprises d'insertion, pas un logiciel : aucune licence de logiciel ne s'applique.",
+      "platforms": [],
+      "officialUrl": "https://www.envie.org/",
+      "advice": "Demander la durée de garantie et l'état des pièces remplacées avant l'achat, et conserver la facture.",
+      "privacyNote": "L'effacement des données contenues dans un appareil déposé relève de l'usager ; le réseau applique sa propre politique de confidentialité pour ses sites.",
+      "sources": [
+        {
+          "organization": "Fédération Envie",
+          "title": "Nos activités — reconditionnement, garantie et collecte",
+          "url": "https://www.envie.org/decouvrir-envie/nos-activites/"
+        },
+        {
+          "organization": "Fédération Envie",
+          "title": "Le réseau Envie — organisation et statut associatif",
+          "url": "https://www.envie.org/decouvrir-envie/le-reseau-envie"
+        }
+      ],
+      "lastVerified": "2026-11-29",
+      "verificationStatus": "vérifié"
+    },
+    {
+      "id": "indice-reparabilite",
+      "title": "Indice de réparabilité",
+      "category": "reparation",
+      "nature": "referentiel",
+      "editor": "Ministère de la Transition écologique",
+      "summary": "Note sur 10, obligatoirement affichée sur certains équipements électriques et électroniques neufs, qui informe sur leur caractère plus ou moins réparable.",
+      "purpose": "Comparer des appareils avant l'achat sur un critère de réparabilité, plutôt que sur le seul prix.",
+      "audience": ["Familles", "Élèves et étudiants", "Enseignants", "Acheteurs publics"],
+      "advantages": [
+        "Information obligatoire et harmonisée entre les modèles",
+        "Couvre notamment les ordinateurs portables",
+        "Critères publics : documentation, disponibilité des pièces, prix, démontage"
+      ],
+      "limitations": [
+        "Ce n'est ni une mesure de durabilité ni une garantie de qualité",
+        "Toutes les catégories de produits ne sont pas couvertes",
+        "La note ne remplace pas l'examen de la garantie et des possibilités de réparation locale"
+      ],
+      "difficulty": "Débutant",
+      "cost": "gratuit",
+      "costDetails": "L'information est gratuite et doit être affichée par les vendeurs ; aucune démarche ni abonnement n'est nécessaire pour la consulter.",
+      "license": null,
+      "licenseNote": "Dispositif réglementaire public : aucune licence de logiciel ne s'applique. Les textes sont publics et leur réutilisation est encadrée par la réglementation.",
+      "platforms": [],
+      "officialUrl": "https://www.ecologie.gouv.fr/politiques-publiques/indice-reparabilite",
+      "advice": "Comparer la note entre modèles proches, puis vérifier la disponibilité réelle des pièces détachées et l'existence d'un réparateur près de chez soi. Depuis 2025, l'indice de durabilité remplace l'indice de réparabilité pour les téléviseurs et les lave-linge, et les smartphones relèvent d'une étiquette énergie depuis juin 2025.",
+      "privacyNote": "Consultation libre, sans compte.",
+      "sources": [
+        {
+          "organization": "Ministère de la Transition écologique",
+          "title": "Indice de réparabilité — catégories concernées et cadre légal",
+          "url": "https://www.ecologie.gouv.fr/politiques-publiques/indice-reparabilite"
+        },
+        {
+          "organization": "Direction de l'information légale et administrative",
+          "title": "Indices de durabilité et de réparabilité — fiche Service-Public",
+          "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F38092"
+        }
+      ],
+      "lastVerified": "2026-11-29",
+      "verificationStatus": "vérifié"
+    },
+    {
+      "id": "ecologic",
+      "title": "Ecologic",
+      "category": "reparation",
+      "nature": "organisme",
+      "editor": "Ecologic",
+      "summary": "Éco-organisme agréé pour la filière des équipements électriques et électroniques, qui organise la collecte, le réemploi et le recyclage des déchets.",
+      "purpose": "Savoir où déposer un appareil usagé et comprendre ce qu'il devient, au lieu de le jeter avec les ordures ménagères.",
+      "audience": ["Familles", "Établissements", "Collectivités", "Associations"],
+      "advantages": [
+        "Réseau national de points de collecte",
+        "Filière agréée par les pouvoirs publics jusqu'en 2027",
+        "Articulation avec le réemploi et la réparation, pas seulement le recyclage"
+      ],
+      "limitations": [
+        "Ecologic coordonne la filière : il ne répare pas les appareils des particuliers",
+        "Le maillage des points de collecte varie selon le territoire",
+        "Le dépôt ne garantit pas le réemploi : le tri décide de la destination"
+      ],
+      "difficulty": "Débutant",
+      "cost": "gratuit",
+      "costDetails": "Le dépôt d'un appareil usagé dans un point de collecte de la filière est organisé sans frais pour l'usager, la filière étant financée par l'éco-participation incluse dans le prix des équipements neufs.",
+      "license": null,
+      "licenseNote": "Organisme agréé, et non un logiciel : aucune licence logicielle ne s'applique.",
+      "platforms": [],
+      "officialUrl": "https://www.ecologic-france.com/",
+      "advice": "Effacer ses données avant le dépôt et privilégier un point de collecte qui oriente vers le réemploi lorsque l'appareil fonctionne encore.",
+      "privacyNote": "L'effacement des données avant dépôt relève de l'usager ; l'organisme applique sa propre politique de confidentialité pour ses sites.",
+      "sources": [
+        {
+          "organization": "Ecologic",
+          "title": "La filière des équipements électriques et électroniques — agrément et périmètre",
+          "url": "https://www.ecologic-france.com/pages/la-filiere-des-equipements-electriques-et-electroniques-et-ses-univers"
+        },
+        {
+          "organization": "Ministère de la Transition écologique",
+          "title": "Équipements électriques et électroniques (DEEE) — éco-organismes agréés",
+          "url": "https://www.ecologie.gouv.fr/politiques-publiques/equipements-electriques-electroniques-deee"
+        }
+      ],
+      "lastVerified": "2026-11-29",
+      "verificationStatus": "vérifié"
+    },
+    {
+      "id": "ifixit",
+      "title": "iFixit",
+      "category": "reparation",
+      "nature": "service",
+      "editor": "iFixit",
+      "summary": "Site de guides de réparation illustrés, classés par appareil et par niveau de difficulté.",
+      "purpose": "Réparer soi-même un appareil en suivant une procédure détaillée, ou évaluer la difficulté avant de commencer.",
+      "audience": ["Familles", "Élèves et étudiants", "Enseignants", "Bricoleurs"],
+      "advantages": [
+        "Guides illustrés, souvent traduits, classés par difficulté",
+        "Couverture large : ordinateurs, smartphones, petit électroménager",
+        "Consultation gratuite des guides"
+      ],
+      "limitations": [
+        "La majorité des contenus est en anglais et les traductions sont partielles",
+        "Site commercial : boutique de pièces et d'outils, avec publicité possible",
+        "Certains guides supposent un outillage spécifique"
+      ],
+      "difficulty": "Intermédiaire",
+      "cost": "gratuit",
+      "costDetails": "La consultation des guides est gratuite ; les pièces détachées, outils et kits vendus sur le site sont payants.",
+      "license": "CC BY-NC-SA 3.0",
+      "licenseNote": "Cette licence couvre les contenus publiés par iFixit : elle autorise le partage et l'adaptation avec attribution et partage à l'identique, mais interdit les usages commerciaux. Elle ne s'applique ni aux marques ni aux logiciels du site.",
+      "platforms": ["Navigateur web"],
+      "officialUrl": "https://www.ifixit.com/",
+      "advice": "Lire le guide en entier et vérifier l'outillage avant de démonter ; pour un appareil sous garantie, vérifier les conditions avant toute ouverture.",
+      "privacyNote": "Site commercial disposant de sa propre politique de confidentialité, distincte de celle du projet.",
+      "sources": [
+        {
+          "organization": "iFixit",
+          "title": "Content Licensing — licence des contenus",
+          "url": "https://www.ifixit.com/Info/Licensing"
+        }
+      ],
+      "lastVerified": "2026-11-29",
+      "verificationStatus": "vérifié"
+    },
+    {
+      "id": "cnil",
+      "title": "CNIL",
+      "category": "guides-institutionnels",
+      "nature": "guide",
+      "editor": "CNIL (Commission nationale de l'informatique et des libertés)",
+      "summary": "Autorité indépendante qui publie des guides pratiques sur la protection des données, dont un guide de sécurité et un guide consacré aux violations de données dans l'éducation.",
+      "purpose": "Savoir quelles obligations s'appliquent au traitement de données d'élèves et comment réagir en cas d'incident.",
+      "audience": ["Enseignants", "Chefs d'établissement", "Collectivités", "Familles"],
+      "advantages": [
+        "Documents de référence gratuits et à jour",
+        "Guide spécifique au secteur de l'éducation publié en mai 2025",
+        "Fiches opérationnelles sur la sécurité et les violations de données"
+      ],
+      "limitations": [
+        "Ce sont des guides, pas des logiciels : ils ne corrigent rien automatiquement",
+        "Le contenu juridique doit être relu à la date de consultation",
+        "L'application à un établissement précis demande une analyse de contexte"
+      ],
+      "difficulty": "Débutant",
+      "cost": "gratuit",
+      "costDetails": "Consultation et téléchargement gratuits ; aucune démarche payante n'est nécessaire pour lire les guides.",
+      "license": null,
+      "licenseNote": "Aucune licence de réutilisation n'a été confirmée pour ces publications : ne pas supposer une licence ouverte. Le lien vers la source officielle est la pratique sûre.",
+      "platforms": [],
+      "officialUrl": "https://www.cnil.fr/",
+      "advice": "Commencer par le guide consacré aux violations de données dans l'éducation si un incident est en cours, puis revenir au guide de sécurité pour les mesures de fond.",
+      "privacyNote": "Consultation libre, sans compte.",
+      "sources": [
+        {
+          "organization": "CNIL",
+          "title": "Guide de la sécurité des données personnelles",
+          "url": "https://www.cnil.fr/fr/guide-de-la-securite-des-donnees-personnelles"
+        },
+        {
+          "organization": "CNIL",
+          "title": "Les violations de données dans l'éducation — guide pratique, mai 2025",
+          "url": "https://cnil.fr/sites/default/files/2025-05/guide_violations_education_etablissements.pdf"
+        }
+      ],
+      "lastVerified": "2026-11-29",
+      "verificationStatus": "vérifié"
+    },
+    {
+      "id": "anssi",
+      "title": "ANSSI",
+      "category": "guides-institutionnels",
+      "nature": "guide",
+      "editor": "ANSSI (Agence nationale de la sécurité des systèmes d'information)",
+      "summary": "Agence nationale qui publie des guides techniques et des recommandations de cybersécurité accessibles gratuitement.",
+      "purpose": "Trouver une recommandation officielle avant de configurer un service, de choisir un hébergement ou de réagir à un incident.",
+      "audience": ["Enseignants", "Administrateurs", "Collectivités", "Élèves et étudiants en informatique"],
+      "advantages": [
+        "Guides gratuits couvrant la gouvernance, la protection et la réponse aux incidents",
+        "Catalogue unifié via MesServicesCyber",
+        "Assistance aux victimes via le dispositif 17Cyber"
+      ],
+      "limitations": [
+        "Les guides sont techniques : tous ne sont pas accessibles aux débutants",
+        "L'agence ne fournit pas d'assistance directe aux particuliers en dehors des dispositifs prévus",
+        "Les recommandations évoluent : vérifier la date de publication"
+      ],
+      "difficulty": "Intermédiaire",
+      "cost": "gratuit",
+      "costDetails": "Consultation et téléchargement gratuits. Les prestations de cybersécurité éventuellement recommandées par les guides sont payantes et fournies par des tiers.",
+      "license": null,
+      "licenseNote": "Aucune licence de réutilisation n'a été confirmée pour ces publications : ne pas supposer une licence ouverte.",
+      "platforms": [],
+      "officialUrl": "https://cyber.gouv.fr/",
+      "advice": "Pour un établissement, partir du parcours de sécurisation proposé par MesServicesCyber plutôt que d'accumuler des guides isolés.",
+      "privacyNote": "Consultation libre, sans compte.",
+      "sources": [
+        {
+          "organization": "ANSSI",
+          "title": "Guides, services numériques et outils",
+          "url": "https://cyber.gouv.fr/offre-de-service/guides-services-numeriques-et-outils"
+        },
+        {
+          "organization": "ANSSI",
+          "title": "Site officiel de l'ANSSI",
+          "url": "https://cyber.gouv.fr/"
+        }
+      ],
+      "lastVerified": "2026-11-29",
+      "verificationStatus": "vérifié"
+    },
+    {
+      "id": "guide-numerique-responsable",
+      "title": "Guide de bonnes pratiques numérique responsable",
+      "category": "guides-institutionnels",
+      "nature": "guide",
+      "editor": "Mission interministérielle numérique écoresponsable (DINUM et Ministère de la Transition écologique)",
+      "summary": "Guide de bonnes pratiques destiné aux organisations qui veulent réduire l'impact environnemental de leurs pratiques numériques.",
+      "purpose": "Passer des intentions de sobriété numérique à des pratiques documentées : achats, usages, fin de vie et hébergement.",
+      "audience": ["Collectivités", "Établissements", "Enseignants", "Services informatiques"],
+      "advantages": [
+        "Cadre commun aux organisations publiques",
+        "Version 1 stabilisée et publiée sous Licence Ouverte",
+        "Couvre l'ensemble du cycle de vie, pas seulement les équipements"
+      ],
+      "limitations": [
+        "Guide généraliste : il ne traite pas des situations pédagogiques particulières",
+        "Certaines préconisations demandent un arbitrage budgétaire",
+        "La version 1 date de 2023 : vérifier les mises à jour avant citation"
+      ],
+      "difficulty": "Intermédiaire",
+      "cost": "gratuit",
+      "costDetails": "Consultation et téléchargement gratuits, sous Licence Ouverte. Les actions recommandées peuvent avoir un coût (achat, mutualisation, formation), à évaluer au cas par cas.",
+      "license": "Licence Ouverte Etalab 2.0",
+      "licenseNote": "La page officielle indique que le guide est publié sous Licence Ouverte Etalab 2.0, dans sa version 1.",
+      "platforms": [],
+      "officialUrl": "https://ecoresponsable.numerique.gouv.fr/publications/bonnes-pratiques",
+      "advice": "Choisir deux ou trois pratiques mesurables plutôt que d'appliquer tout le guide, et documenter les gains pour justifier la poursuite.",
+      "privacyNote": "Consultation libre, sans compte.",
+      "sources": [
+        {
+          "organization": "Mission interministérielle numérique écoresponsable",
+          "title": "Guide de bonnes pratiques numérique responsable pour les organisations — version 1",
+          "url": "https://ecoresponsable.numerique.gouv.fr/publications/bonnes-pratiques"
+        },
+        {
+          "organization": "DINUM",
+          "title": "Jeu de données du guide — producteur et licence",
+          "url": "https://www.data.gouv.fr/datasets/guide-de-bonnes-pratiques-numerique-responsable-pour-les-organisations"
+        }
+      ],
+      "lastVerified": "2026-11-29",
+      "verificationStatus": "vérifié"
+    },
+    {
+      "id": "referentiel-education-nationale",
+      "title": "Référentiel du numérique responsable pour l'éducation",
+      "category": "guides-institutionnels",
+      "nature": "referentiel",
+      "editor": "Ministère de l'Éducation nationale",
+      "summary": "Référentiel intégré à la doctrine technique du numérique pour l'éducation, qui fixe des exigences d'écoresponsabilité, d'accessibilité, d'éthique et d'usage de l'intelligence artificielle.",
+      "purpose": "Fournir aux fournisseurs de services numériques éducatifs et aux décideurs un cadre commun d'exigences, utilisable dans les marchés publics.",
+      "audience": ["Collectivités", "Établissements", "Fournisseurs de services numériques éducatifs", "Enseignants"],
+      "advantages": [
+        "Cadre officiel, articulé avec la commande publique",
+        "Réunit écoresponsabilité, accessibilité et éthique dans un même document",
+        "Documents publics, consultables en ligne"
+      ],
+      "limitations": [
+        "Document destiné aux concepteurs et aux acheteurs : peu utile tel quel à un élève",
+        "Le référentiel évolue avec la doctrine : vérifier la version applicable",
+        "Sa mise en œuvre exige une traduction opérationnelle propre à chaque projet"
+      ],
+      "difficulty": "Intermédiaire",
+      "cost": "gratuit",
+      "costDetails": "Consultation et téléchargement gratuits ; aucune démarche payante n'est nécessaire.",
+      "license": null,
+      "licenseNote": "Aucune licence de réutilisation n'a été confirmée pour ce document. La page institutionnelle annonce une version 2026 de la doctrine, tandis que le référentiel du numérique responsable reste publié au lien de septembre 2025 : la version applicable doit être confirmée avant citation.",
+      "platforms": [],
+      "officialUrl": "https://www.education.gouv.fr/les-referentiels-450069",
+      "advice": "Citer la page « Les référentiels » plutôt que l'adresse du fichier PDF, qui peut changer, et vérifier la date de la version avant de s'appuyer sur une exigence précise.",
+      "privacyNote": "Consultation libre, sans compte.",
+      "sources": [
+        {
+          "organization": "Ministère de l'Éducation nationale",
+          "title": "Les référentiels — doctrine technique du numérique pour l'éducation",
+          "url": "https://www.education.gouv.fr/les-referentiels-450069"
+        },
+        {
+          "organization": "Ministère de l'Éducation nationale",
+          "title": "Référentiel du numérique responsable pour l'éducation — document PDF",
+          "url": "https://www.education.gouv.fr/sites/default/files/2025-09/doctrine-technique-du-num-rique-pour-l-ducation---r-f-rentiel-du-num-rique-responsable-pour-l-ducation-439554.pdf"
+        }
+      ],
+      "lastVerified": "2026-11-29",
+      "verificationStatus": "partiel"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Illustration de la mission Protéger les données de l'école" fill="none">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#C6F432" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0B0B0C" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#g)"/>
+  <!-- shield -->
+  <g transform="translate(230,70)">
+    <path d="M90 0 L180 30 V110 C180 175 140 225 90 250 C40 225 0 175 0 110 V30 Z" fill="#0f0f10" stroke="#C6F432" stroke-width="2.5"/>
+    <path d="M90 30 L150 50 V110 C150 155 125 190 90 208 C55 190 30 155 30 110 V50 Z" fill="#141416" stroke="#ffffff" stroke-opacity="0.15"/>
+    <circle cx="90" cy="120" r="26" fill="#0b0b0c" stroke="#C6F432" stroke-width="2"/>
+    <path d="M78 120 L88 130 L104 110" stroke="#C6F432" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="82" y="150" width="16" height="22" rx="3" fill="#C6F432" fill-opacity="0.7"/>
+  </g>
+  <!-- data streams -->
+  <g stroke="#ffffff" stroke-opacity="0.25" stroke-width="1.5" fill="none">
+    <path d="M40 120 L180 120" stroke-dasharray="6 6"/>
+    <path d="M40 160 L180 160" stroke-dasharray="6 6"/>
+    <path d="M40 200 L180 200" stroke-dasharray="6 6"/>
+  </g>
+  <g fill="#C6F432" fill-opacity="0.8">
+    <rect x="50" y="112" width="14" height="16" rx="3"/>
+    <rect x="80" y="152" width="14" height="16" rx="3"/>
+    <rect x="110" y="192" width="14" height="16" rx="3"/>
+  </g>
+  <g stroke="#C6F432" stroke-opacity="0.4" stroke-width="1.5" fill="none">
+    <path d="M420 120 L560 120" stroke-dasharray="6 6"/>
+    <path d="M420 160 L560 160" stroke-dasharray="6 6"/>
+    <path d="M420 200 L560 200" stroke-dasharray="6 6"/>
+  </g>
+  <g fill="#ffffff" fill-opacity="0.7">
+    <rect x="430" y="112" width="14" height="16" rx="3"/>
+    <rect x="460" y="152" width="14" height="16" rx="3"/>
+    <rect x="490" y="192" width="14" height="16" rx="3"/>
+  </g>
+  <!-- lock icons -->
+  <g transform="translate(520,260)" fill="#C6F432" fill-opacity="0.8">
+    <rect x="0" y="10" width="30" height="24" rx="4"/>
+    <path d="M6 10 V4 C6 0 24 0 24 4 V10" stroke="#0b0b0c" stroke-width="3" fill="none"/>
+    <circle cx="15" cy="22" r="3" fill="#0b0b0c"/>
+  </g>
+  <!-- network nodes -->
+  <g stroke="#C6F432" stroke-opacity="0.5" fill="#C6F432">
+    <circle cx="120" cy="300" r="5"/>
+    <circle cx="200" cy="320" r="5"/>
+    <circle cx="280" cy="305" r="5"/>
+    <line x1="120" y1="300" x2="200" y2="320" stroke-opacity="0.4" stroke-width="1.5"/>
+    <line x1="200" y1="320" x2="280" y2="305" stroke-opacity="0.4" stroke-width="1.5"/>
+  </g>
+</svg>

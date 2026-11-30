@@ -1,0 +1,110 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <title>Quiz - Le Village Numérique Résistant</title>
+  <meta name="description" content="Quiz éducatif sur le NIRD et le numérique responsable.">
+    <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+<link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+  <header class="glass-nav">
+    <a href="../index.html" class="site-brand" aria-label="Accueil du Village Résistant">
+      <span class="site-brand__logo">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 3L4 8.5V19L12 22L20 19V8.5L12 3Z" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"></path>
+          <path d="M12 3V13M12 13L4 8.5M12 13L20 8.5" stroke="#C6F432" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+          <circle cx="12" cy="13" r="2" fill="#C6F432"></circle>
+        </svg>
+      </span>
+      <span class="site-brand__name">Village <span class="site-brand__accent">Résistant</span></span>
+    </a>
+
+    <nav aria-label="Navigation principale" class="desktop-nav">
+      <a class="nav-link" href="../index.html">Accueil</a>
+      <a class="nav-link" href="village.html">Village</a>
+      <a class="nav-link" href="missions.html">Missions</a>
+      <a class="nav-link is-active" href="quiz.html" aria-current="page">Quiz</a>
+      <a class="nav-link" href="badges.html">Badges</a>
+      <a class="nav-link" href="simulateur.html">Simulateur</a>
+      <a class="nav-link" href="solutions.html">Solutions</a>
+      <a class="nav-link" href="communaute.html">Communauté</a>
+    </nav>
+
+    <div class="header-actions">
+      <button type="button" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg class="menu-toggle__icon" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div id="mobile-menu" class="mobile-menu">
+    <nav aria-label="Navigation mobile">
+      <a href="../index.html">Accueil</a>
+      <a href="village.html">Village</a>
+      <a href="missions.html">Missions</a>
+      <a href="quiz.html" aria-current="page">Quiz</a>
+      <a href="badges.html">Badges</a>
+      <a href="simulateur.html">Simulateur</a>
+      <a href="solutions.html">Solutions</a>
+      <a href="communaute.html">Communauté</a>
+      <button type="button" class="mobile-menu__close">Fermer le menu</button>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <section class="section section--first">
+      <div class="container">
+        <h1>Quiz éducatif</h1>
+        <p class="section-text">
+          Répondez à 10 questions pour tester vos connaissances sur le numérique libre,
+          responsable et durable.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div id="quiz-best"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-heading">Thèmes</h2>
+        <div id="quiz-themes" class="quiz-themes"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-heading" id="quiz-title">Question</h2>
+        <div id="quiz-question">
+          <p class="section-text">Choisissez un thème pour commencer le quiz.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="glass-nav">
+    <div class="container">
+      <p>Le Village Numérique Résistant - Quiz et badges.<span aria-hidden="true"> · </span><a class="footer-link" href="contribuer.html">Contribuer</a></p>
+    </div>
+  </footer>
+
+  <script type="module" src="../js/quiz.js"></script>
+  <script type="module" src="../js/navigation.js"></script>
+</body>
+</html>
+
+

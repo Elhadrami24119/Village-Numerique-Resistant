@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+" filePath="C:\Users\hp\village-numerique-resistant\.gitignore"
+# Assistants et outils locaux
+.freebuff/
+.claude/
+
+# Secrets locaux Cloudflare / Wrangler
+.dev.vars
+.dev.vars.*
+
+# Artefacts et captures générées
+artifacts/
